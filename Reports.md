@@ -2,7 +2,7 @@
 
 The JarHC report is available in text or HTML format. Both report formats contain the same information.
 
-### Examples
+#### Examples
 
 Example reports for ASM 7.0:
 * [Text report](https://github.com/smarkwal/jarhc/blob/master/src/site/example-report-asm-7.0.txt?raw=true)
