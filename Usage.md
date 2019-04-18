@@ -4,7 +4,9 @@ JarHC is currently only avaiable as command line application:
 java -jar jarhc-1.1-with-deps.jar [options] <path> [<path>]*
 ```
 
-where `<path>` is an absolute or relative path to a JAR file, a directory with JAR files, or Maven artifact coordinates of the form `"<GroupID>:<ArtifactID>:<Version>"`. In case of a directory, all JAR files found in that directory and any subdirectories (recursive) are included in the analyis.
+### Arguments
+
+`<path>` is an absolute or relative path to a JAR file, a directory with JAR files, or Maven artifact coordinates of the form `"<GroupID>:<ArtifactID>:<Version>"`. In case of a directory, all JAR files found in that directory and any subdirectories (recursive) are included in the analyis.
 
 If `<path>` is a path to a WAR file, JarHC includes all JAR files from `/WEB-INF/lib` folder in the analysis.
 
