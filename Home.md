@@ -13,37 +13,58 @@ If you don't know what JAR hell is, check out these articles:
 
 ## How JarHC works
 
-The input to JarHC is a set of JAR files, called the "classpath". This is usually a bunch of third-party libraries used in a Java project. JarHC analyzes these JAR files and generates a report for various aspects:
+The input to JarHC is a set of JAR files, called the "classpath". This is usually a bunch of third-party libraries used in a Java project. JarHC analyzes these JAR files and generates a report for various aspects.
+
+## Report sections
 
 ### JAR Files 
 
-List of JAR files found in classpath with information like file size, number of classes and resources, whether the JAR file is a multi-release JAR or a JPMS module, the SHA-1 checksum, and Maven artifact coordinates (if the checksum is found on Maven Central).
+List of JAR files found in classpath with the following information:
+
+* File size
+* Number of Java classes in JAR file
+* Number of Resources in JAR file
+* Is JAR file a multi-release JAR?
+* Is JAR file a JPMS module? If yes, what is the module name?
+* SHA-1 checksum
+* Maven artifact coordinates (if checksum is found on Maven Central)
 
 ### Class Versions
 
-Java versions for which the classes in the JAR files have been compiled. This allows you to find the "minimum Java version" required to run all classes.
+Java versions for which the Java classes in the JAR files have been compiled. This allows you to find the "minimum Java version" required to run all classes.
 
 ### JAR Dependencies
 
-Dependencies between JAR files ("uses" and "used by").
+Lists dependencies between JAR files ("uses" and "used by").
 
 ### Packages
 
-List of packages per JAR file. Also checks for split packages (packages found in multiple JAR files) and "fat JARs" (JARs with a mix of very different packages, potentially because multiple JAR files have been merged).
+* List of packages per JAR file. 
+* Checks for split packages: packages found in multiple JAR files.
+* Checks for "fat JARs": JARs with a mix of very different packages, potentially because multiple JAR files have been merged.
 
 ### Duplicate Classes
 
-Java classes which exist in more than one JAR file and Java classes found in the classpath shadowing classes with the same name in the underlying JDK/JRE implementation. Also checks how "similar" those duplicate classes are (exact copy, same API, ...). Resources (files other than Java class files) found in more than one JAR file under the exact same path and name.
+* Java classes found in more than one JAR file of the classpath.
+* Java classes found in classpath shadowing provided or runtime Java classes (JRE/JDK).
+* Resources (files other than Java class files) found in more than one JAR file under the exact same path and name.
+
+Also checks how "similar" duplicate and shadowed Java classes are (exact copy, same API, or different API).
 
 ### Binary Compatibility
 
-Validates superclass and interface contracts, method calls, and field access. Reports missing classes, methods, or fields. Validates access permissions.
+Validates superclass and interface contracts, method calls, and field access. Reports missing classes, methods, or fields, and validates access permissions.
 
 ### Blacklist
 
-Use of dangerous, unsafe, unstable, or deprecated classes and methods, like "sun.misc.Unsafe" or "System.exit(...)", or annotations like @Beta or @Deprecated.
+Reports use of dangerous, unsafe, unstable, or deprecated classes and methods:
+
+* `sun.misc.Unsafe`
+* `System.exit(...)`, `Runtime.exit(...)`, or `Runtime.halt(...)`
+* `System.load(...)`, `System.loadLibrary(...)`, `Runtime.load(...)`, or `Runtime.loadLibrary(...)`
+* `Runtime.exec(...)`
+* `@Deprecated`, `@VisibleForTesting`, `@Beta`, `@DoNotCall`, 
 
 ### Java Runtime
 
-Information about the Java runtime installation.
-
+Information about the Java Runtime (JRE or JDK) used to run JarHC.
