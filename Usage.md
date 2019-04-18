@@ -8,9 +8,9 @@ where `<path>` is an absolute or relative path to a JAR file, a directory with J
 
 If `<path>` is a path to a WAR file, JarHC includes all JAR files from `/WEB-INF/lib` folder in the analysis.
 
-## Options
+### Options
 
-### Report format
+#### Report format
 
 ```
 -f <type> | --format <type>
@@ -19,7 +19,7 @@ Report format: "text" or "html".
 
 Default value is "text".
 
-### Report file path
+#### Report file path
 
 ```
 -o <file> | --output <file>
@@ -31,7 +31,7 @@ Note: If a file is specified but no format, JarHC tries to guess the format base
 * *.txt -> text report
 * *.html -> HTML report
 
-### Report title
+#### Report title
 
 ```
 -t <title> | --title <title>
@@ -42,7 +42,7 @@ Default: "JAR Health Check Report".
 
 Example: `-t "MyApp 1.0"`
 
-### Report sections
+#### Report sections
 
 ```
 -s <sections> | --sections <sections>
@@ -66,7 +66,7 @@ Sections:
 * bl - Blacklist
 * jr - Java Runtime
 
-#### Classpath ####
+#### Classpath
 
 ```
 -cp <path> | --classpath <path>
@@ -75,7 +75,7 @@ Instead of passing JAR files as arguments, you can also use the option "--classp
 
 Example: `--classpath myapp-1.0.jar,mylib-1.0.jar,libs`
 
-### Provided and runtime classpath
+#### Provided and runtime classpath
 
 ```
 --provided <path>
@@ -87,7 +87,7 @@ The value for these options can be a single JAR file, a single directory, or a c
 
 Example: `--provided servlet-api-3.0.jar,jsp-api-3.0.jar --runtime $JAVA_HOME/jre/lib`
 
-### JAR file names
+#### JAR file names
 
 ```
 --remove-version
