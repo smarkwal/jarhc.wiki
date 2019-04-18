@@ -1,4 +1,1 @@
-***
-JarHC - JAR Health Check
-Website: [http://jarhc.org](http://jarhc.org)
-Twitter: [@JarHealthCheck](https://twitter.com/JarHealthCheck)
+JarHC - JAR Health Check | [jarhc.org](http://jarhc.org) | [@JarHealthCheck](https://twitter.com/JarHealthCheck)
