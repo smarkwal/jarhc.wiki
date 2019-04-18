@@ -1,5 +1,3 @@
-# Usage
-
 JarHC is currently only avaiable as command line application:
 
 ```
@@ -10,9 +8,9 @@ where `<path>` is an absolute or relative path to a JAR file, a directory with J
 
 If `<path>` is a path to a WAR file, JarHC includes all JAR files from `/WEB-INF/lib` folder in the analysis.
 
-# Options
+## Options
 
-## Report format
+### Report format
 
 ```
 -f <type> | --format <type>
