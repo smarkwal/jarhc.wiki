@@ -1,3 +1,5 @@
+![JarHC Logo](https://github.com/smarkwal/jarhc/blob/master/src/site/images/jarhc-logo.png?raw=true)
+
 # JarHC - JAR Health Check
 
 JarHC is a static analysis tool to help you find your way through "JAR hell" or "classpath hell".
