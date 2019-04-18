@@ -29,19 +29,27 @@ List of JAR files found in classpath with the following information:
 * SHA-1 checksum
 * Maven artifact coordinates (if checksum is found on Maven Central)
 
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-jar-files.png?raw=true)
+
 ### Class Versions
 
 Java versions for which the Java classes in the JAR files have been compiled. This allows you to find the "minimum Java version" required to run all classes.
 
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-class-versions.png?raw=true)
+
 ### JAR Dependencies
 
 Lists dependencies between JAR files ("uses" and "used by").
+
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-jar-dependencies.png?raw=true)
 
 ### Packages
 
 * List of packages per JAR file. 
 * Checks for split packages: packages found in multiple JAR files.
 * Checks for "fat JARs": JARs with a mix of very different packages, potentially because multiple JAR files have been merged.
+
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-packages.png?raw=true)
 
 ### Duplicate Classes
 
@@ -68,3 +76,5 @@ Reports use of dangerous, unsafe, unstable, or deprecated classes and methods:
 ### Java Runtime
 
 Information about the Java Runtime (JRE or JDK) used to run JarHC.
+
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-java-runtime.png?raw=true)
