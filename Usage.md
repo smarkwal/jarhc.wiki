@@ -69,7 +69,7 @@ Sections:
 #### Classpath ####
 
 ```
---cp <path> | --classpath <path>
+-cp <path> | --classpath <path>
 ```
 Instead of passing JAR files as arguments, you can also use the option "--classpath". As for arguments, this option supports passing a JAR file, a directory with JAR files, a WAR file, or Maven artifact coordinates.
 
