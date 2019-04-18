@@ -7,3 +7,5 @@
 * [License](https://github.com/smarkwal/jarhc/wiki/License)
 * [Developers](https://github.com/smarkwal/jarhc/wiki/Developers)
 
+[jarhc.org](http://jarhc.org) | 
+[@JarHealthCheck](https://twitter.com/JarHealthCheck)
