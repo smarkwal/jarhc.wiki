@@ -104,3 +104,19 @@ With "--use-artifact-name", JarHC will re-generate the JAR file name from the ar
 You can also combine the two options, in which case JarHC will generate a JAR file name based on the artifact ID but without version number. Example: "l4j-127.jar" may become "log4j.jar".
 
 Those options only have an impact on the JAR file names as they are shown in the report. The actual JAR files on disk are of course not renamed.
+
+#### Path to cache directory
+
+```
+--data <path>
+--nodata
+```
+Specify the path to a local data directory used to cache information about artifacts.
+
+Default: "./.jarhc"
+
+Example: `--data /var/jarhc`
+
+If the directory does not exist, it is automatically created.
+
+Use "--nodata" to avoid caching information in a local data directory.
