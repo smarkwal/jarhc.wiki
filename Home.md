@@ -75,6 +75,14 @@ Reports use of dangerous, unsafe, unstable, or deprecated classes and methods:
 * `Runtime.exec(...)`
 * `@Deprecated`, `@VisibleForTesting`, `@Beta`, `@DoNotCall`, 
 
+Checks for executable files bundled as resources:
+
+* `*.dll`
+* `*.exe`
+* `*.so`
+* `*.bat`
+* `*.sh`
+
 ### Java Runtime
 
 Information about the Java Runtime (JRE or JDK) used to run JarHC.

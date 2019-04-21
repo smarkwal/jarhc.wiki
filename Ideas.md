@@ -4,7 +4,6 @@
 
 * Option `--group <scope>` to chose whether issues should be grouped by Java class or only by JAR file, like a level of detail.
 * Option `--level <level>` to set issue severity threshold to "error", "warn", or "info". (Prerequisite: categorization of all issues)
-* Option `--skip-empty` to not include empty sections in report.
 * Option `--release <number>` to specify the Java release (for correct handling of multi-release JAR files).
 * Option `--debug` or `--verbose` to generate more detailed output.
 
@@ -17,7 +16,8 @@
 
 #### Analyzers
 
-* Blacklist: Use of native code (declaration of or calls to native methods), executable resources (.dll, .so, .exe, ...).
+* Blacklist: Add option "--blacklist <path>" to pass a file with blacklist patterns.
+* Blacklist: Use of native code (declaration of or calls to native methods).
 * Blacklist: Use of `System.gc()`, `Thread.stop()`, `Collection.parallelStream()`, `BaseStream.parallel()`, ...
 * Duplicate Classes: Calculate similarity of duplicate resources.
 * API similarity: Calculate similarity level as percentage value. If two classes have a different API, calculate "how different" they are.
