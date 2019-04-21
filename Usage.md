@@ -68,6 +68,25 @@ Sections:
 * bl - Blacklist
 * jr - Java Runtime
 
+#### Skip empty sections
+
+```
+--skip-empty
+```
+Empty sections will not be included in the report.
+
+Example:
+If an analysis shows that there are no duplicate classes and resources, 
+the section "Duplicate Classes" is not included in the report.
+
+This option mainly applies to the sections listing issues:
+
+* Duplicate Classes
+* Binary Compatibility
+* Blacklist
+
+Other sections are never empty.
+
 #### Classpath
 
 ```
