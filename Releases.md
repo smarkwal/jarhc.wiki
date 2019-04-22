@@ -5,6 +5,14 @@
 
 ### Release notes
 
+#### Version 1.2
+
+* Feature: New report format "list" implemented. It is a plain text format but uses a list-like approach instead of ASCII art tables. It is expected to be more useful when comparing reports with tools like diff.
+* Feature: Blacklist analyzer: Report executable files bundled as resources: .exe, .dll, .so, .bat, .sh.
+* Feature: New command line option "--skip-empty" to exclude empty sections from the report.
+* Feature: New command line options "--data <path>" and "--nodata" added.
+* Dependencies: Upgrade to ASM 7.1, JUnit 5.4.2, and Mockito 2.27.0.
+
 #### Version 1.1
 
 * Feature: Support for nested JAR files ("JARs in JARs").
