@@ -34,7 +34,6 @@
 #### Report
 
 * JAR Files: Add link to Maven Central using SHA-1 checksum of a JAR file (HTML report only).
-* Change text report to be more "linear" (nested bullet points list instead of ASCII art tables).
 * Add an "Overview" section listing the number of issues (errors, warnings, infos) found in every section.
 * Report Format: Make implementations self-describing: getType() returns "text" or "html", getExtensions() returns "txt" or "html", etc. 
 Goal: The factory can decide automatically which implementation to use based on command line arguments.

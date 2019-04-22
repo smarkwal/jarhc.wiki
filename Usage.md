@@ -17,7 +17,11 @@ If `<path>` is a path to a WAR file, JarHC includes all JAR files from `/WEB-INF
 ```
 -f <type> | --format <type>
 ```
-Report format: "text" or "html".
+Report format: "text", "list", or "html".
+
+* "text" generates a text report with tables using "ASCII art".
+* "list" generates a text report with lists instead of tables.
+* "html" generates an HTML 5 report with tables.
 
 Default value is "text".
 
