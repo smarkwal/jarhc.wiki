@@ -19,12 +19,11 @@
 * Blacklist: Add option "--blacklist <path>" to pass a file with blacklist patterns.
 * Blacklist: Use of native code (declaration of or calls to native methods).
 * Blacklist: Use of `System.gc()`, `Thread.stop()`, `Collection.parallelStream()`, `BaseStream.parallel()`, ...
-* Duplicate Classes: Calculate similarity of duplicate resources.
 * API similarity: Calculate similarity level as percentage value. If two classes have a different API, calculate "how different" they are.
 * New analyzer: Detect class files for non-Java languages (Kotlin, ...). Is there a way to detect whether a class has been generated from another language?
 * New analyzer: "JPMS Module Dependencies" (requires, exports, opens, ...).
 * Binary Compatibility: Check annotation references (does the annotation exist, are all mandatory parameters present, is the target class accessible, etc.)
-* Binary Compatibility: Are all interface/abstract methods implemented? Is overriding of a method allowed?
+* Binary Compatibility: Is overriding of a method allowed?
 * JAR Dependencies: Include "soft" dependencies through constant strings containing Java class names (potential use of reflection).
 * JAR Dependencies: Include dependencies from metadata, e.g., service provider configuration in META-INF/services/, etc.
 * JAR Dependencies: Add a "dependency weight" by the number of references.
