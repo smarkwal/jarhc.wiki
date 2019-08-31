@@ -57,7 +57,6 @@ Goal: The factory can decide automatically which implementation to use based on 
 * Maven: Split into multi-module project? jarhc-core, jarhc-cli, jarhc-jmh, jarhc-gui, jarhc-maven-plugin, jarhc-gradle-plugin, jarhc-intellij-plugin, jarhc-sonar-plugin, jarhc-ant-task, ...
 * Maven: Deploy site to GitHub Pages (use GitHub Maven Plugin?)
 * Maven: Integrate FindBugs, Checkstyle, etc
-* Tests: Remove dependency on junit-pioneer after migration to JUnit 5.4+. Migrate to new TempDirectory extension added in JUnit 5.4.
 
 ### Documentation
 
