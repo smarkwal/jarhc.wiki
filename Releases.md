@@ -9,6 +9,7 @@
 
 Feature: Binary Compatibility analyzer: Report unimplemented abstract methods.
 Feature: Duplicate Classes analyzer: Check if duplicate resources are exact copies or have different content.
+Bugfix: Classpath: When collecting JAR files from a directory, always sort files and directories by name (case-insensitive). This guarantees a stable order across different platforms (Windows, Linux, macOS, ...). Add first all JAR files in the current directory, and then search for JAR files in subdirectories.
 Bugfix: Classpath: When looking for a class by name, search through JAR files in the order they appear on the classpath.
 Performance: Binary Compatibility analyzer: Analyze class definitions with multiple threads in parallel.
 Dependencies: JSON in Java 20190722, JUnit 5.5.1, and Mockito 3.0.0.
