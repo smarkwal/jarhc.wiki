@@ -1,6 +1,6 @@
 ### Reports
 
-The JarHC report is available in text or HTML format. Both report formats contain the same information.
+The JarHC report is available in text or HTML format. All report formats contain the same information.
 
 #### Examples
 
