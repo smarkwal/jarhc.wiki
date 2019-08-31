@@ -1,9 +1,18 @@
 ### Downloads
 
-* [jarhc-1.2-with-deps.jar](https://github.com/smarkwal/jarhc/releases/download/v1.2/jarhc-1.2-with-deps.jar) (342 KB, 2019-04-22, includes all dependencies)
-* [jarhc-1.2.jar](https://github.com/smarkwal/jarhc/releases/download/v1.2/jarhc-1.2.jar) (167 KB, 2019-04-22)
+* [jarhc-1.3-with-deps.jar](https://github.com/smarkwal/jarhc/releases/download/v1.3/jarhc-1.3-with-deps.jar) (352 KB, 2019-08-31, includes all dependencies)
+* [jarhc-1.3.jar](https://github.com/smarkwal/jarhc/releases/download/v1.3/jarhc-1.3.jar) (172 KB, 2019-08-31)
 
 ### Release notes
+
+#### Version 1.3
+
+Feature: Binary Compatibility analyzer: Report unimplemented abstract methods.
+Feature: Duplicate Classes analyzer: Check if duplicate resources are exact copies or have different content.
+Bugfix: Classpath: When looking for a class by name, search through JAR files in the order they appear on the classpath.
+Performance: Binary Compatibility analyzer: Analyze class definitions with multiple threads in parallel.
+Dependencies: JSON in Java 20190722, JUnit 5.5.1, and Mockito 3.0.0.
+Build: Run automated tests with Travis CI on OpenJDK 8 - 12.
 
 #### Version 1.2
 
