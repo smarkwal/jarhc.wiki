@@ -5,7 +5,6 @@
 * Option `--group <scope>` to chose whether issues should be grouped by Java class or only by JAR file, like a level of detail.
 * Option `--level <level>` to set issue severity threshold to "error", "warn", or "info". (Prerequisite: categorization of all issues)
 * Option `--release <number>` to specify the Java release (for correct handling of multi-release JAR files).
-* Option `--debug` or `--verbose` to generate more detailed output.
 
 #### Class loading
 
