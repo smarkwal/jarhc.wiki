@@ -5,6 +5,7 @@
 * Option `--group <scope>` to chose whether issues should be grouped by Java class or only by JAR file, like a level of detail.
 * Option `--level <level>` to set issue severity threshold to "error", "warn", or "info". (Prerequisite: categorization of all issues)
 * Option `--release <number>` to specify the Java release (for correct handling of multi-release JAR files).
+* Support other artifact coordinate formats beside Maven like Buildr or Gradle.
 
 #### Class loading
 
@@ -27,7 +28,8 @@
 * JAR Dependencies: Include dependencies from metadata, e.g., service provider configuration in META-INF/services/, etc.
 * JAR Dependencies: Add a "dependency weight" by the number of references.
 * JAR Dependencies: Report circular dependencies.
-* JAR Files: Report code signing information (certificate, subject, ...). Validate signrature.
+* JAR Files: Report code signing information (certificate, subject, ...). Validate signature.
+* New analyzer: "Missing Dependencies" (auto-suggest missing dependencies based on missing classes or packages).
 
 #### Report
 
@@ -47,6 +49,7 @@ Goal: The factory can decide automatically which implementation to use based on 
 * Packages: Do not report "split package" issue because of duplicate classes.
 * Fix `--remove-version` and `--use-artifact-name` for nested JAR files.
 * Implement consistent sorting of JAR files in report sections (some are case-sensitive, some case-insensitive).
+* Fix "Interface is an annotation" bug. Example: Analyze jaxb-impl-2.3.0.jar
 
 ### Technical debts
 
