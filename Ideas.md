@@ -49,7 +49,6 @@ Goal: The factory can decide automatically which implementation to use based on 
 * Packages: Do not report "split package" issue because of duplicate classes.
 * Fix `--remove-version` and `--use-artifact-name` for nested JAR files.
 * Implement consistent sorting of JAR files in report sections (some are case-sensitive, some case-insensitive).
-* Fix "Interface is an annotation" bug. Example: Analyze jaxb-impl-2.3.0.jar
 
 ### Technical debts
 
