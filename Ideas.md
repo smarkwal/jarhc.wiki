@@ -11,7 +11,7 @@
 
 * Load and analyze Java class files found in WAR files under WEB-INF/classes/.
 * Compile and analyze JSP files found in WAR files.
-* Support individual *.class files on the classpath (cobine them into an artificial "classes.jar").
+* Support individual *.class files on the classpath (combine them into an artificial "classes.jar").
 * Correct handling of multi-release JAR files (requires option `--release <number>`)
 
 #### Analyzers
@@ -33,7 +33,7 @@
 
 #### Report
 
-* JAR Files: Add link to Maven Central using SHA-1 checksum of a JAR file (HTML report only).
+* Dependencies: Add link to Maven Central using SHA-1 checksum of a JAR file (HTML report only).
 * Add an "Overview" section listing the number of issues (errors, warnings, infos) found in every section.
 * Report Format: Make implementations self-describing: getType() returns "text" or "html", getExtensions() returns "txt" or "html", etc. 
 Goal: The factory can decide automatically which implementation to use based on command line arguments.

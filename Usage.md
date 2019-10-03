@@ -66,6 +66,7 @@ Sections:
 * jf - JAR Files
 * cv - Class Versions
 * jd - JAR Dependencies
+* d  - Dependencies
 * p  - Packages
 * dc - Duplicate Classes
 * bc - Binary Compatibility

@@ -41,9 +41,13 @@ Java versions for which the Java classes in the JAR files have been compiled. Th
 
 ### JAR Dependencies
 
-Lists dependencies between JAR files ("uses" and "used by").
+Lists dependencies between JAR files ("uses" and "used by"). This report is based on actual usage of classes, methods and fields in Java code.
 
 ![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-jar-dependencies.png?raw=true)
+
+### Dependencies
+
+Lists direct dependencies as declared in POM files and analyzes whether these dependencies are satisfied (available on the classpath).
 
 ### Packages
 
