@@ -1,9 +1,21 @@
 ### Downloads
 
-* [jarhc-1.3-with-deps.jar](https://github.com/smarkwal/jarhc/releases/download/v1.3/jarhc-1.3-with-deps.jar) (352 KB, 2019-08-31, includes all dependencies)
-* [jarhc-1.3.jar](https://github.com/smarkwal/jarhc/releases/download/v1.3/jarhc-1.3.jar) (172 KB, 2019-08-31)
+* [jarhc-1.4-with-deps.jar](https://github.com/smarkwal/jarhc/releases/download/v1.4/jarhc-1.4-with-deps.jar) (429 KB, 2019-10-03, includes all dependencies)
+* [jarhc-1.4.jar](https://github.com/smarkwal/jarhc/releases/download/v1.4/jarhc-1.4.jar) (199 KB, 2019-10-03)
 
 ### Release notes
+
+#### Version 1.4
+
+* Feature: Dependencies analyzer: Report direct dependencies as declared in POM files, and analyze their availability on the class path.
+* Feature: Support Apache Buildr artifact coordinates.
+* Feature: New command line option "--strategy ParentFirst|ParentLast" to control the class loader strategy.
+* Feature: New command line option "--debug" to enable debug log output.
+* Dependencies: Add SLF4J 1.7.28.
+* Bugfix: Binary Compatibility analyzer: Do not perform access check on return type of method call.
+* Bugfix: Command line: Accept Maven coordinates without packaging information.
+* Bugfix: ClassDefBuilder: Do not add reference to return type of method for method calls.
+* Bugfix: Binary Compatibility analyzer: Do not report error "Interface is an annotation" if a class is implementing an annotation interface.
 
 #### Version 1.3
 
