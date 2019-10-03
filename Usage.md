@@ -12,6 +12,23 @@ If `<path>` is a path to a WAR file, JarHC includes all JAR files from `/WEB-INF
 
 ### Options
 
+#### Help
+
+```
+--help
+--version
+```
+
+Print usage information or version information, and then exit.
+
+#### Debug output
+
+```
+--debug
+```
+
+Enable verbose output.
+
 #### Report format
 
 ```
@@ -112,6 +129,22 @@ Specify additional paths to JAR files or directories with JAR files handled as "
 The value for these options can be a single JAR file, a single directory, or a comma-separated list of JAR files and/or directories. These options can also be used multiple times to add multiple JAR files or directories.
 
 Example: `--provided servlet-api-3.0.jar,jsp-api-3.0.jar --runtime $JAVA_HOME/jre/lib`
+
+#### Class loading strategy
+
+```
+--strategy ParentLast|ParentFirst
+```
+
+Define the strategy when searching for classes on the classpath.
+
+With "ParentFirst", JarHC will first try to find the class on the runtime classpath, then on the provided classpath, and finally on the normal classpath.
+
+With "ParentLast", JarHC will first try to find the class on the normal classpath, then on the provided classpath, and finally on the runtime classpath.
+
+Default: "ParentLast"
+
+Example: `--strategy ParentFirst`
 
 #### JAR file names
 
