@@ -1,7 +1,7 @@
-JarHC is currently only avaiable as command line application:
+JarHC is currently only available as command line application:
 
 ```
-java -jar jarhc-1.4-with-deps.jar [options] <path> [<path>]*
+java -jar jarhc-1.5-with-deps.jar [options] <path> [<path>]*
 ```
 
 ### Arguments

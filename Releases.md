@@ -1,7 +1,7 @@
 ### Downloads
 
-* [jarhc-1.4-with-deps.jar](https://github.com/smarkwal/jarhc/releases/download/v1.4/jarhc-1.4-with-deps.jar) (429 KB, 2019-10-03, includes all dependencies)
-* [jarhc-1.4.jar](https://github.com/smarkwal/jarhc/releases/download/v1.4/jarhc-1.4.jar) (199 KB, 2019-10-03)
+* [jarhc-1.5-with-deps.jar](https://github.com/smarkwal/jarhc/releases/download/v1.5/jarhc-1.5-with-deps.jar) (5.4 MB, 2021-08-05, includes all dependencies)
+* [jarhc-1.5.jar](https://github.com/smarkwal/jarhc/releases/download/v1.5/jarhc-1.5.jar) (201 KB, 2021-08-05)
 
 ### Release notes
 
