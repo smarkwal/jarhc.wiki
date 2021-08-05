@@ -166,14 +166,11 @@ Those options only have an impact on the JAR file names as they are shown in the
 
 ```
 --data <path>
---nodata
 ```
 Specify the path to a local data directory used to cache information about artifacts.
 
-Default: "./.jarhc"
+Default: "~/.jarhc"
 
-Example: `--data /var/jarhc`
+Example: `--data /tmp/jarhc`
 
 If the directory does not exist, it is automatically created.
-
-Use "--nodata" to avoid caching information in a local data directory.

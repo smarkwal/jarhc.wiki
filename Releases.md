@@ -5,6 +5,12 @@
 
 ### Release notes
 
+#### Version 1.5
+
+* Change: Dependencies analyzer: Use Maven/Aether libraries to resolve dependencies.
+* Change: The default value of command line option "--data" has been changed from "./.jarhc" to "~/.jarhc".
+* Change: The command line option "--nodata" is no longer supported.
+
 #### Version 1.4
 
 * Feature: Dependencies analyzer: Report direct dependencies as declared in POM files, and analyze their availability on the class path.
