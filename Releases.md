@@ -5,6 +5,11 @@
 
 ### Release notes
 
+#### Version 1.6
+
+* Dependencies: Upgrade to ASM 9.2, JSON In Java 20211205, and SLF4J 1.7.32.
+* Test dependencies: Upgrade to JUnit 5.8.2, Mockito 4.1.0, and JMH 1.32.
+
 #### Version 1.5
 
 * Change: Dependencies analyzer: Use Maven/Aether libraries to resolve dependencies.
