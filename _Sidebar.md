@@ -6,6 +6,7 @@
 * [Dependencies](https://github.com/smarkwal/jarhc/wiki/Dependencies)
 * [Ideas](https://github.com/smarkwal/jarhc/wiki/Ideas)
 * [License](https://github.com/smarkwal/jarhc/wiki/License)
+* [Development](https://github.com/smarkwal/jarhc/wiki/Development)
 * [Developers](https://github.com/smarkwal/jarhc/wiki/Developers)
 
 [jarhc.org](http://jarhc.org) | 
