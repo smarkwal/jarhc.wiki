@@ -33,6 +33,12 @@ List of JAR files found in classpath with the following information:
 
 ![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-jar-files.png?raw=true)
 
+### Modules
+
+Extract JPMS module information from all JAR files from `module-info.class` files. If there is no such information, look for a JAR manifest attribute "Automatic-Module-Name". Otherwise, auto-generate module name based on file name.
+
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-modules.png?raw=true)
+
 ### Class Versions
 
 Java versions for which the Java classes in the JAR files have been compiled. This allows you to find the "minimum Java version" required to run all classes.

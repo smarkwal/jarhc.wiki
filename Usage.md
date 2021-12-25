@@ -81,6 +81,7 @@ If the list of sections is prefixed with '-' the given sections are excluded. Ex
 Sections:
 
 * jf - JAR Files
+* m - Modules
 * cv - Class Versions
 * jd - JAR Dependencies
 * d  - Dependencies
