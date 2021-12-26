@@ -99,8 +99,7 @@ Sections:
 Empty sections will not be included in the report.
 
 Example:
-If an analysis shows that there are no duplicate classes and resources, 
-the section "Duplicate Classes" is not included in the report.
+If an analysis shows that there are no duplicate classes and resources, the section "Duplicate Classes" is not included in the report.
 
 This option mainly applies to the sections listing issues:
 
@@ -110,11 +109,26 @@ This option mainly applies to the sections listing issues:
 
 Other sections are never empty.
 
+#### Release
+
+```
+-r <number> | --release <number>
+```
+
+Specify the Java release used when loading classes and resources from multi-release JAR files.
+
+The value for this option must be a Java major version number greater or equal to 8.
+
+Default: Major version of Java runtime used to run JarHC.
+
+Example: `--release 11`
+
 #### Classpath
 
 ```
 -cp <path> | --classpath <path>
 ```
+
 Instead of passing JAR files as arguments, you can also use the option "--classpath". As for arguments, this option supports passing a JAR file, a directory with JAR files, a WAR file, or Maven artifact coordinates.
 
 Example: `--classpath myapp-1.0.jar,mylib-1.0.jar,libs`
