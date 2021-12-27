@@ -11,7 +11,7 @@
 * Feature: Binary Compatibility: Report inconsistency between class file version and multi-release bundling. Example: "Compiled for Java 17, but bundled for Java 11."
 * Feature: New section "Modules" added with information about JPMS modules.
 * Feature: Support JAR manifest attribute "Automatic-Module-Name".
-* Dependencies: Upgrade to ASM 9.2, JSON In Java 20211205, and SLF4J 1.7.32.
+* Dependencies: Upgrade to ASM 9.2, JSON In Java 20211205, Aether 1.1.0, and SLF4J 1.7.32.
 * Test dependencies: Upgrade to JUnit 5.8.2, Mockito 4.1.0, and JMH 1.32.
 
 #### Version 1.5
