@@ -7,6 +7,7 @@
 
 #### Version 1.6
 
+* Build: Migrate from Maven to Gradle/Kotlin.
 * Feature: Support for multi-release JAR files with new command line option "--release".
 * Feature: Binary Compatibility: Report inconsistency between class file version and multi-release bundling. Example: "Compiled for Java 17, but bundled for Java 11."
 * Feature: New section "Modules" added with information about JPMS modules.
