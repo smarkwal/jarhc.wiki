@@ -183,9 +183,10 @@ Those options only have an impact on the JAR file names as they are shown in the
 --data <path>
 ```
 Specify the path to a local data directory used to cache information about artifacts.
+If this option is not present, JarHC will check if environment variable `JARHC_DATA` is set and use its value.
 
 Default: "~/.jarhc"
 
-Example: `--data /tmp/jarhc`
+Example: `--data /tmp/jarhc` or `export JARHC_DATA=/tmp/jarhc`
 
 If the directory does not exist, it is automatically created.
