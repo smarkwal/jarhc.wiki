@@ -4,7 +4,6 @@
 
 * Option `--group <scope>` to chose whether issues should be grouped by Java class or only by JAR file, like a level of detail.
 * Option `--level <level>` to set issue severity threshold to "error", "warn", or "info". (Prerequisite: categorization of all issues)
-* Option `--release <number>` to specify the Java release (for correct handling of multi-release JAR files).
 * Support other artifact coordinate formats beside Maven like Buildr or Gradle.
 
 #### Class loading
@@ -12,7 +11,6 @@
 * Load and analyze Java class files found in WAR files under WEB-INF/classes/.
 * Compile and analyze JSP files found in WAR files.
 * Support individual *.class files on the classpath (combine them into an artificial "classes.jar").
-* Correct handling of multi-release JAR files (requires option `--release <number>`)
 
 #### Analyzers
 
@@ -21,7 +19,7 @@
 * Blacklist: Use of `System.gc()`, `Thread.stop()`, `Collection.parallelStream()`, `BaseStream.parallel()`, ...
 * API similarity: Calculate similarity level as percentage value. If two classes have a different API, calculate "how different" they are.
 * New analyzer: Detect class files for non-Java languages (Kotlin, ...). Is there a way to detect whether a class has been generated from another language?
-* New analyzer: "JPMS Module Dependencies" (requires, exports, opens, ...).
+* Modules: Analyze module dependencies (satisfied, missing, services, etc.)
 * Binary Compatibility: Check annotation references (does the annotation exist, are all mandatory parameters present, is the target class accessible, etc.)
 * Binary Compatibility: Is overriding of a method allowed?
 * JAR Dependencies: Include "soft" dependencies through constant strings containing Java class names (potential use of reflection).
