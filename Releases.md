@@ -7,6 +7,7 @@
 
 #### Version 1.6
 
+* Feature: The special value "--data TEMP" can be used to create a temporary data directory.
 * Feature: Support environment variable `JARHC_DATA` to set path to local data directory.
 * Build: Migrate from Maven to Gradle/Kotlin.
 * Feature: Support for multi-release JAR files with new command line option "--release".
