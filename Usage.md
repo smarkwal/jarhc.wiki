@@ -21,10 +21,11 @@ If `<path>` is a path to a WAR file, JarHC includes all JAR files from `/WEB-INF
 
 Print usage information or version information, and then exit.
 
-#### Debug output
+#### Debug and trace output
 
 ```
 --debug
+--trace
 ```
 
 Enable verbose output.

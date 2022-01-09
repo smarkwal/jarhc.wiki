@@ -7,6 +7,7 @@
 
 #### Version 1.6
 
+* Feature: New command line option "--trace" to enable trace log output.
 * Feature: The special value "--data TEMP" can be used to create a temporary data directory.
 * Feature: Support environment variable `JARHC_DATA` to set path to local data directory.
 * Build: Migrate from Maven to Gradle/Kotlin.
