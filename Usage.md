@@ -178,6 +178,15 @@ You can also combine the two options, in which case JarHC will generate a JAR fi
 
 Those options only have an impact on the JAR file names as they are shown in the report. The actual JAR files on disk are of course not renamed.
 
+#### Ignore missing annotations
+
+```
+--ignore-missing-annotations
+```
+Binary Compatibility will not report an issue if no class definition is found for an annotation.
+
+This can be used to suppress warnings if libraries make heavy use of annotations for code analysis like @NonNull or @SuppressFBWarnings.
+
 #### Path to cache directory
 
 ```

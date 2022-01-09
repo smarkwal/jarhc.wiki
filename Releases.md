@@ -7,6 +7,7 @@
 
 #### Version 1.6
 
+* Feature: Binary Compatibility: New command line option "--ignore-missing-annotations" can be used to suppress issues when no class definition is found for an annotation.
 * Feature: New command line option "--trace" to enable trace log output.
 * Feature: The special value "--data TEMP" can be used to create a temporary data directory.
 * Feature: Support environment variable `JARHC_DATA` to set path to local data directory.
