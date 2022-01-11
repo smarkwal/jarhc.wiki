@@ -1,24 +1,25 @@
 ### Downloads
 
-* [jarhc-1.5-with-deps.jar](https://github.com/smarkwal/jarhc/releases/download/v1.5/jarhc-1.5-with-deps.jar) (5.4 MB, 2021-08-05, includes all dependencies)
-* [jarhc-1.5.jar](https://github.com/smarkwal/jarhc/releases/download/v1.5/jarhc-1.5.jar) (201 KB, 2021-08-05)
+The latest version can be downloaded from [Releases](https://github.com/smarkwal/jarhc/releases).
 
 ### Release notes
 
 #### Version 1.6
 
 * Feature: Binary Compatibility: New command line option "--ignore-missing-annotations" can be used to suppress issues when no class definition is found for an annotation.
-* Feature: New command line option "--trace" to enable trace log output.
-* Feature: The special value "--data TEMP" can be used to create a temporary data directory.
-* Feature: Support environment variable `JARHC_DATA` to set path to local data directory.
-* Build: Migrate from Maven to Gradle/Kotlin.
 * Feature: Support for multi-release JAR files with new command line option "--release".
 * Feature: Binary Compatibility: Report inconsistency between class file version and multi-release bundling. Example: "Compiled for Java 17, but bundled for Java 11."
 * Feature: New section "Modules" added with information about JPMS modules.
 * Feature: Support JAR manifest attribute "Automatic-Module-Name".
-* Dependencies: Upgrade to ASM 9.2, JSON In Java 20211205, Aether 1.1.0, and SLF4J 1.7.32.
-* Test dependencies: Upgrade to JUnit 5.8.2, Mockito 4.1.0, and JMH 1.34.
-* Build: Remove integration with Travis CI.
+* Change: Reports: Remove column "Module" from section "JAR Files".
+* Change: Reports: Move column "Multi-release" from section "JAR Files" to section "Class Versions".
+* Feature: New command line option "--trace" to enable trace log output.
+* Feature: The special value "--data TEMP" can be used to create a temporary data directory.
+* Feature: Support environment variable `JARHC_DATA` to set path to local data directory.
+* Bugfix: Build: Add manifest attribute to mark jarhc-with-deps.jar as multi-release JAR.
+* Change: Build: Migrate from Maven to Gradle/Kotlin.
+* Change: Dependencies: Upgrade to ASM 9.2, JSON In Java 20211205, Aether 1.1.0, and SLF4J 1.7.32.
+* Change: Test dependencies: Upgrade to JUnit 5.8.2, Mockito 4.1.0, and JMH 1.34.
 
 #### Version 1.5
 

@@ -1,4 +1,4 @@
-![JarHC Logo](https://github.com/smarkwal/jarhc/blob/master/src/site/images/jarhc-logo.png?raw=true)
+![JarHC Logo](https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true)
 
 # JarHC - JAR Health Check
 
@@ -31,29 +31,31 @@ List of JAR files found in classpath with the following information:
 * SHA-1 checksum
 * Maven artifact coordinates (if checksum is found on Maven Central)
 
-![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-jar-files.png?raw=true)
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-jar-files.png?raw=true)
 
 ### Modules
 
 Extract JPMS module information from all JAR files from `module-info.class` files. If there is no such information, look for a JAR manifest attribute "Automatic-Module-Name". Otherwise, auto-generate module name based on file name.
 
-![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-modules.png?raw=true)
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-modules.png?raw=true)
 
 ### Class Versions
 
 Java versions for which the Java classes in the JAR files have been compiled. This allows you to find the "minimum Java version" required to run all classes.
 
-![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-class-versions.png?raw=true)
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-class-versions.png?raw=true)
 
 ### JAR Dependencies
 
 Lists dependencies between JAR files ("uses" and "used by"). This report is based on actual usage of classes, methods and fields in Java code.
 
-![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-jar-dependencies.png?raw=true)
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-jar-dependencies.png?raw=true)
 
 ### Dependencies
 
 Lists direct dependencies as declared in POM files and analyzes whether these dependencies are satisfied (available on the classpath).
+
+![Dependencies](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-dependencies.png?raw=true)
 
 ### Packages
 
@@ -61,7 +63,7 @@ Lists direct dependencies as declared in POM files and analyzes whether these de
 * Checks for split packages: packages found in multiple JAR files.
 * Checks for "fat JARs": JARs with a mix of very different packages, potentially because multiple JAR files have been merged.
 
-![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-packages.png?raw=true)
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-packages.png?raw=true)
 
 ### Duplicate Classes
 
@@ -93,8 +95,10 @@ Checks for executable files bundled as resources:
 * `*.bat`
 * `*.sh`
 
+![Blacklist](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-blacklist.png?raw=true)
+
 ### Java Runtime
 
 Information about the Java Runtime (JRE or JDK) used to run JarHC.
 
-![JAR Files](https://github.com/smarkwal/jarhc/blob/master/src/site/images/reports/report-section-java-runtime.png?raw=true)
+![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-java-runtime.png?raw=true)
