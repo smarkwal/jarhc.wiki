@@ -4,7 +4,7 @@
 
 JarHC is a static analysis tool to help you find your way through "JAR hell" or "classpath hell".
 
-Its main purpose is to analyze a set of JAR files (*.jar) and check whether they are compatible on a binary level, and whether they contain any "unpleasant surprises" for you.
+Its main purpose is to analyze a set of JAR files (*.jar), WAR files (*.war), and JMOD files (*.jmod) and check whether they are compatible on a binary level, and whether they contain any "unpleasant surprises" for you.
 
 ## Motivation
 
@@ -19,7 +19,7 @@ The input to JarHC is a set of JAR files, called the "classpath". This is usuall
 
 ## Report sections
 
-### JAR Files 
+### JAR Files
 
 List of JAR files found in classpath with the following information:
 
@@ -59,7 +59,7 @@ Lists direct dependencies as declared in POM files and analyzes whether these de
 
 ### Packages
 
-* List of packages per JAR file. 
+* List of packages per JAR file.
 * Checks for split packages: packages found in multiple JAR files.
 * Checks for "fat JARs": JARs with a mix of very different packages, potentially because multiple JAR files have been merged.
 
@@ -85,7 +85,7 @@ Reports use of dangerous, unsafe, unstable, or deprecated classes and methods:
 * `System.exit(...)`, `Runtime.exit(...)`, or `Runtime.halt(...)`
 * `System.load(...)`, `System.loadLibrary(...)`, `Runtime.load(...)`, or `Runtime.loadLibrary(...)`
 * `Runtime.exec(...)`
-* `@Deprecated`, `@VisibleForTesting`, `@Beta`, `@DoNotCall`, 
+* `@Deprecated`, `@VisibleForTesting`, `@Beta`, `@DoNotCall`,
 
 Checks for executable files bundled as resources:
 
