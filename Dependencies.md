@@ -6,5 +6,5 @@ JarHC has dependencies on the following third-party libraries:
 * [org.json / JSON In Java 20211205](https://github.com/stleary/JSON-java)
 * [Maven Aether Provider 3.3.9](https://maven.apache.org/ref/3.3.9/maven-aether-provider/)
 * [Aether 1.1.0](https://wiki.eclipse.org/Aether)
-* [SLF4J 1.7.32](https://www.slf4j.org)
+* [SLF4J 1.7.33](https://www.slf4j.org)
 
