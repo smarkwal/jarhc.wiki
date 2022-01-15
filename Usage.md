@@ -187,6 +187,13 @@ Binary Compatibility will not report an issue if no class definition is found fo
 
 This can be used to suppress warnings if libraries make heavy use of annotations for code analysis like @NonNull or @SuppressFBWarnings.
 
+#### Ignore exact copy
+
+```
+--ignore-exact-copy
+```
+Duplicate Classes section does not list classes and resources which are identical.
+
 #### Path to cache directory
 
 ```
