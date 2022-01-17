@@ -4,6 +4,10 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
+#### Version 1.8-SNAPSHOT
+
+* See [commits since version 1.7](https://github.com/smarkwal/jarhc/compare/v1.7...master).
+
 #### Version 1.7
 
 * Feature: Support analysis of JMOD files.
