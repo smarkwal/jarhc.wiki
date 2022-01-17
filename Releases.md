@@ -4,9 +4,14 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
-#### Version 1.7-SNAPSHOT
+#### Version 1.7
 
-* See [commits since version 1.6](https://github.com/smarkwal/jarhc/compare/v1.6...master).
+* Feature: Support analysis of JMOD files.
+* Feature: Duplicate Classes: Calculate API similarity.
+* Feature: Duplicate Classes: New command line option '--ignore-exact-copy' to not report duplicate classes or resources which are exact copies.
+* Bugfix: Binary Compatibility: Fix access control for members in outer and inner classes.
+* Bugfix: Binary Compatibility: Support for MethodHandle and VarHandle implemented.
+* Change: Dependencies: Upgrade to SLF4J 1.7.33.
 
 #### Version 1.6
 
