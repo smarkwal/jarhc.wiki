@@ -4,8 +4,17 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
-#### Version 1.8-SNAPSHOT
+#### Version 2.0-SNAPSHOT
 
+JarHC 2.0 requires at least Java 11. It does not run on Java 8 anymore.
+
+However, Java 8 projects can still be analyzed with the following options:
+```
+--release 8 --runtime <JAVA_HOME>/jre/lib/rt.jar
+```
+where `<JAVA_HOME>` is the path to a Java 8 installation.
+
+* Change: JarHC 2.0 requires at least Java 11.
 * See [commits since version 1.7](https://github.com/smarkwal/jarhc/compare/v1.7...master).
 
 #### Version 1.7
