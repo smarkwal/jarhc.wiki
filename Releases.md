@@ -10,7 +10,7 @@ JarHC 2.0 requires at least Java 11. It does not run on Java 8 anymore.
 
 However, Java 8 projects can still be analyzed with the following options:
 ```
---release 8 --runtime <JAVA_HOME>/jre/lib/rt.jar
+--release 8 --runtime <JAVA_HOME>/jre/lib
 ```
 where `<JAVA_HOME>` is the path to a Java 8 installation.
 
