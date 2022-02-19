@@ -15,6 +15,8 @@ However, Java 8 projects can still be analyzed with the following options:
 where `<JAVA_HOME>` is the path to a Java 8 installation.
 
 * Change: JarHC 2.0 requires at least Java 11.
+* Feature: The command line option "--output" can be used multiple times to generate multiple reports.
+* Change: The command line option "--format" is no longer supported.
 * See [commits since version 1.7](https://github.com/smarkwal/jarhc/compare/v1.7...master).
 
 #### Version 1.7

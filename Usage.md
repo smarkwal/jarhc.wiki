@@ -30,30 +30,21 @@ Print usage information or version information, and then exit.
 
 Enable verbose output.
 
-#### Report format
-
-```
--f <type> | --format <type>
-```
-Report format: "text", "list", or "html".
-
-* "text" generates a text report with tables using "ASCII art".
-* "list" generates a text report with lists instead of tables.
-* "html" generates an HTML 5 report with tables.
-
-Default value is "text".
-
 #### Report file path
 
 ```
 -o <file> | --output <file>
 ```
 Report file path. If this option is not present, the report is printed to STDOUT.
+This option can be specified multiple times to generate multiple reports with different formats:
 
 Note: If a file is specified but no format, JarHC tries to guess the format based on the filename extension:
 
 * *.txt -> text report
+* *-list.txt -> list report
 * *.html -> HTML report
+
+Example: `-o report.html -o report.txt -o report-list.txt`
 
 #### Report title
 
