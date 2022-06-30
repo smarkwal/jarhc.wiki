@@ -4,6 +4,10 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
+#### Version 2.0.1-SNAPSHOT
+
+* See [commits since version 2.0.0](https://github.com/smarkwal/jarhc/compare/v2.0.0...develop).
+
 #### Version 2.0.0
 
 JarHC 2.0.0 requires at least Java 11. It does not run on Java 8 anymore.
