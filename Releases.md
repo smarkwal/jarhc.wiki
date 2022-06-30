@@ -22,7 +22,6 @@ where `<JAVA_HOME>` is the path to a Java 8 installation.
 * Bugfix: Increase upper limit for number of files in a JAR archive from 10000 to 25000.
 * Change: Dependencies: Upgrade to ASM 9.3, SLF4J 1.7.36, and JSON In Java 20220320.
 * Change: Test dependencies: Upgrade to Mockito 4.6.1, AssertJ 3.23.1, Testcontainers 1.17.3, and JMH 1.35.
-* See [commits since version 1.7](https://github.com/smarkwal/jarhc/compare/v1.7...master).
 
 #### Version 1.7
 
