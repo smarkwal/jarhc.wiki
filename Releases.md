@@ -4,9 +4,9 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
-#### Version 2.0-SNAPSHOT
+#### Version 2.0.0
 
-JarHC 2.0 requires at least Java 11. It does not run on Java 8 anymore.
+JarHC 2.0.0 requires at least Java 11. It does not run on Java 8 anymore.
 
 However, Java 8 projects can still be analyzed with the following options:
 ```
@@ -14,9 +14,14 @@ However, Java 8 projects can still be analyzed with the following options:
 ```
 where `<JAVA_HOME>` is the path to a Java 8 installation.
 
-* Change: JarHC 2.0 requires at least Java 11.
+* Change: JarHC 2.0.0 requires at least Java 11.
+* Feature: Binary Compatibility: Check if referenced class is in package which is exported to module of source class.
 * Feature: The command line option "--output" can be used multiple times to generate multiple reports.
 * Change: The command line option "--format" is no longer supported.
+* Change: Performance improvements for better memory usage and faster analysis.
+* Bugfix: Increase upper limit for number of files in a JAR archive from 10000 to 25000.
+* Change: Dependencies: Upgrade to ASM 9.3, SLF4J 1.7.36, and JSON In Java 20220320.
+* Change: Test dependencies: Upgrade to Mockito 4.6.1, AssertJ 3.23.1, Testcontainers 1.17.3, and JMH 1.35.
 * See [commits since version 1.7](https://github.com/smarkwal/jarhc/compare/v1.7...master).
 
 #### Version 1.7
