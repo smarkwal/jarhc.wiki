@@ -2,7 +2,7 @@
 
 #### Full build
 
-While JarHC can run on Java 8 and greater, the Gradle build requires at least Java 11.
+The Gradle build requires at least Java 11.
 
 Check if Java is installed and which version is used by default:
 
