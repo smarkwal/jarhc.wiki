@@ -6,7 +6,8 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 #### Version 2.0.1-SNAPSHOT
 
-* Change: Test dependencies: Upgrade to JUnit 5.9.0.
+* Change: Dependencies: Upgrade to SLF4J 2.0.0.
+* Change: Test dependencies: Upgrade to JUnit 5.9.0 and Mockito 4.7.0.
 * See [commits since version 2.0.0](https://github.com/smarkwal/jarhc/compare/v2.0.0...develop).
 
 #### Version 2.0.0
