@@ -4,7 +4,7 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
-#### Version 2.0.1-SNAPSHOT
+#### Version 2.1.0-SNAPSHOT
 
 * Change: Dependencies: Upgrade to SLF4J 2.0.0.
 * Change: Test dependencies: Upgrade to JUnit 5.9.0 and Mockito 4.7.0.
