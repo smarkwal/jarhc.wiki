@@ -199,3 +199,23 @@ Default: "~/.jarhc"
 Example: `--data /tmp/jarhc` or `export JARHC_DATA=/tmp/jarhc`
 
 If the directory does not exist, it is automatically created.
+
+### Load options from a file
+
+```
+--options <path>
+```
+
+Load additional options from a file.
+The file must contain one option per line.
+Empty lines and lines starting with '#' are ignored.
+Use '${...}' to reference environment variables.
+
+Example options file:
+```
+--title MyApp 1.0
+--classpath myapp-1.0.jar,mylib-1.0.jar,libs
+--release 8
+--runtime ${JDK_8_HOME}/jre/lib
+--output report.html
+```
