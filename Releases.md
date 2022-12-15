@@ -8,7 +8,7 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 * Feature: The command line option "--options <file>" can be used to load additional options from a file.
 * Change: Dependencies: Upgrade to ASM 9.4, SLF4J 2.0.6, JSON In Java 20220924, Commons Codec 1.15, and Plexus Common Utilities 3.5.0.
-* Change: Test dependencies: Upgrade to JUnit 5.9.1, Testcontainers 1.17.6, Mockito 4.9.0, and JMH 1.36.
+* Change: Test dependencies: Upgrade to JUnit 5.9.1, Testcontainers 1.17.6, Mockito 4.10.0, and JMH 1.36.
 * See [commits since version 2.0.0](https://github.com/smarkwal/jarhc/compare/v2.0.0...develop).
 
 #### Version 2.0.0
