@@ -19,13 +19,25 @@ JAVA_HOME=/opt/java/jdk-11
 Then, run a full build with Gradle Wrapper:
 
 ```shell
-./gradlew clean build
+./gradlew :jarhc:build
 ```
 
 To run a build without unit and integration tests:
 
 ```shell
-./gradlew clean build -Pskip.tests
+./gradlew :jarhc:build -Pskip.tests
+```
+
+To run the release tests:
+
+```shell
+./gradlew :jarhc-release-tests:test
+```
+
+To run the benchmarks:
+
+```shell
+./gradlew :jarhc-benchmarks:runBenchmarks
 ```
 
 #### Sonar analysis
@@ -57,7 +69,7 @@ To run an analysis with Dependency-Check:
 
 The reports can be found under `./build/reports/dependency-check`.
 
-Note: Dependency-Check caches information about known vulnerabilities in a local database under `./depenency-check`. 
+Note: Dependency-Check caches information about known vulnerabilities in a local database under `./depenency-check`.
 The first run can take a long time because Dependency-Check must download a lot of information from [NVD](https://nvd.nist.gov/).
 Subsequent runs should be much faster.
 
