@@ -53,7 +53,7 @@ export SONAR_TOKEN=your-token-here
 Finally, run the Sonar analysis.
 
 ```shell
-./gradlew sonarqube
+./gradlew sonar
 ```
 
 Scan results can be found in SonarCloud:
