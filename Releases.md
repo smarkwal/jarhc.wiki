@@ -7,6 +7,7 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 #### Version 2.1.0
 
 * Feature: The command line option "--options <file>" can be used to load additional options from a file.
+* Change: The main artifact `jarhc-2.1.0.jar` has an automatic module name `org.jarhc`.
 * Change: Dependencies: Upgrade to ASM 9.4, SLF4J 2.0.6, JSON In Java 20220924, Commons Codec 1.15, and Plexus Common Utilities 3.5.0.
 * Change: Dependencies: Remove `slf4j-simple` as direct dependency and `simplelogger.properties` as resource. Both are still included in `jarhc-with-deps-2.1.0.jar`.
 * Change: Test dependencies: Upgrade to JUnit 5.9.1, Testcontainers 1.17.6, Mockito 4.10.0, and JMH 1.36.
