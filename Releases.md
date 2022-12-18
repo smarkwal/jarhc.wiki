@@ -4,6 +4,10 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
+#### Version 2.1.1-SNAPSHOT
+
+* See [commits since version 2.1.0](https://github.com/smarkwal/jarhc/compare/v2.1.0...develop).
+
 #### Version 2.1.0
 
 * Feature: The command line option "--options <file>" can be used to load additional options from a file.
