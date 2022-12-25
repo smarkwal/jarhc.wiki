@@ -1,4 +1,4 @@
-JarHC is currently only available as command line application:
+JarHC is available as command line application:
 
 ```
 java -jar jarhc-with-deps.jar [options] <artifact> [<artifact>]*
