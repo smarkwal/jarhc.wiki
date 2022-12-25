@@ -6,7 +6,7 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 #### Version 2.1.1-SNAPSHOT
 
-* See [commits since version 2.1.0](https://github.com/smarkwal/jarhc/compare/v2.1.0...develop).
+* See [commits since version 2.1.0](https://github.com/smarkwal/jarhc/compare/v2.1.0...master).
 
 #### Version 2.1.0
 
