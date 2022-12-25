@@ -1,7 +1,7 @@
 [JarHC - JAR Health Check](https://github.com/smarkwal/jarhc/wiki)
 * [Walk-through](https://github.com/smarkwal/jarhc/wiki/WalkThrough)
 * [Usage](https://github.com/smarkwal/jarhc/wiki/Usage)
-* [Gradle Plugin](https://github.com/smarkwal/jarhc/wiki/GradlePlugin.md)
+* [Gradle Plugin](https://github.com/smarkwal/jarhc/wiki/GradlePlugin)
 * [Reports](https://github.com/smarkwal/jarhc/wiki/Reports)
 * [Releases](https://github.com/smarkwal/jarhc/wiki/Releases)
 * [Requirements](https://github.com/smarkwal/jarhc/wiki/Requirements)
