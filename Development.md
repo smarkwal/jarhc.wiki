@@ -58,20 +58,3 @@ Finally, run the Sonar analysis.
 
 Scan results can be found in SonarCloud:
 https://sonarcloud.io/project/overview?id=smarkwal_jarhc
-
-#### OWASP Dependency-Check
-
-To run an analysis with Dependency-Check:
-
-```shell
-./gradlew dependencyCheckAnalyze
-```
-
-The reports can be found under `./build/reports/dependency-check`.
-
-Note: Dependency-Check caches information about known vulnerabilities in a local database under `./depenency-check`.
-The first run can take a long time because Dependency-Check must download a lot of information from [NVD](https://nvd.nist.gov/).
-Subsequent runs should be much faster.
-
-Information about OWASP Dependency-Check:
-https://owasp.org/www-project-dependency-check/
