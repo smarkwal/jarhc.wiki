@@ -4,8 +4,11 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
-#### Version 2.1.1-SNAPSHOT
+#### Version 3.0.0-SNAPSHOT
 
+JarHC 3.0.0 requires at least Java 17. It does not run on Java 11 anymore.
+
+* Change: JarHC 3.0.0 requires at least Java 17.
 * Feature: Add command line option `--sort-rows` to sort JAR files in reports by name.
 * See [commits since version 2.1.0](https://github.com/smarkwal/jarhc/compare/v2.1.0...master).
 
