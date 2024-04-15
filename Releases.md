@@ -4,6 +4,10 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
+#### Version 2.2.1-SNAPSHOT
+
+* See [commits since version 2.2.0](https://github.com/smarkwal/jarhc/compare/v2.2.0...develop).
+
 #### Version 2.2.0
 
 * Feature: Add command line option `--sort-rows` to sort JAR files in reports by name.
