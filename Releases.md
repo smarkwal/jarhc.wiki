@@ -4,16 +4,19 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
-#### Version 2.2.1-SNAPSHOT
+#### Version 2.2.1
 
-* See [commits since version 2.2.0](https://github.com/smarkwal/jarhc/compare/v2.2.0...master).
+* Bugfix: Use "User-Agent" header of Firefox browser when sending requests to search.maven.org.
+* Change: Dependencies: Upgrade to SLF4J 2.0.16, Guava 33.3.0-jre, Plexus Common Utilities 3.5.1, and Commons Codec 1.17.1.
+* Change: Test dependencies: Upgrade to JUnit 5.11.0, Testcontainers 1.20.1, Mockito 5.13.0, AssertJ 3.26.3, Commons Lang 3.17.0, and Commons Compress 1.27.1.
+* Change: Build: Use Gradle 8.10.1.
 
 #### Version 2.2.0
 
 * Feature: Add command line option `--sort-rows` to sort JAR files in reports by name.
 * Feature: Add a cache directory tag file 'CACHEDIR.TAG' to the data directory.
 * Change: Dependencies: Upgrade to ASM 9.7, JSON In Java 20240303, SLF4J 2.0.13, Guava 33.1.0-jre, Plexus Common Utilities 3.5.1, and Commons Codec 1.16.1.
-* Change: Test dependencies: Upgrade to 5.10.2, Testcontainers 1.19.7, Mockito 5.11.0, AssertJ 3.25.3, Commons Lang 3.14.0, Commons IO 2.16.1, Commons Compress 1.26.1, and JMH 1.37.
+* Change: Test dependencies: Upgrade to JUnit 5.10.2, Testcontainers 1.19.7, Mockito 5.11.0, AssertJ 3.25.3, Commons Lang 3.14.0, Commons IO 2.16.1, Commons Compress 1.26.1, and JMH 1.37.
 * Change: Build: Use Gradle 8.7 and Java 17.
 * Change: Tests: Run release tests on Java 11, 17, and 21.
 
