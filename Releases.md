@@ -4,6 +4,10 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
+#### Version 2.2.3-SNAPSHOT
+
+* See [commits since version 2.2.2](https://github.com/smarkwal/jarhc/compare/v2.2.2...master).
+
 #### Version 2.2.2
 
 * Feature: Use Java System Properties to configure HTTP client for Maven Search API.
