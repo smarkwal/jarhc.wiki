@@ -228,3 +228,34 @@ Example options file:
 --runtime ${JDK_8_HOME}/jre/lib
 --output report.html
 ```
+
+### Java System Properties
+
+A set of low-level options can be set using Java System Properties.
+
+#### HTTP client for Maven Search API
+
+URL pattern with `%s` as placeholder for checksum:
+```
+jarhc.search.url = https://search.maven.org/solrsearch/select?q=1:%%22%s%%22&rows=20&wt=json
+```
+
+Timeout in seconds:
+```
+jarhc.search.timeout = 65
+```
+
+Important: The Maven Search API often requires 15, 30, or even 45 seconds to respond.
+If the timeout is too short, JarHC may not find the artifact.
+
+HTTP request header "User-Agent":
+```
+jarhc.search.headers.User-Agent = Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:129.0) Gecko/20100101 Firefox/129.0
+```
+
+The above default User-Agent value is from a Firefox browser on Ubuntu Linux in September 2024.
+
+Additional HTTP request headers:
+```
+jarhc.search.headers.<NAME> = <VALUE>
+```
