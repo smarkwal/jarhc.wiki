@@ -4,9 +4,10 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
-#### Version 2.2.2-SNAPSHOT
+#### Version 2.2.2
 
-* See [commits since version 2.2.1](https://github.com/smarkwal/jarhc/compare/v2.2.1...master).
+* Feature: Use Java System Properties to configure HTTP client for Maven Search API.
+* Change: Increase default request timeout for Maven Search API from 10 seconds to 65 seconds.
 
 #### Version 2.2.1
 
