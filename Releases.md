@@ -4,6 +4,10 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
+#### Version 2.2.2-SNAPSHOT
+
+* See [commits since version 2.2.1](https://github.com/smarkwal/jarhc/compare/v2.2.1...master).
+
 #### Version 2.2.1
 
 * Bugfix: Use "User-Agent" header of Firefox browser when sending requests to search.maven.org.
