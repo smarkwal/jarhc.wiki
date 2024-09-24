@@ -4,7 +4,7 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 ### Release notes
 
-#### Version 2.2.3-SNAPSHOT
+#### Version 3.0.0-SNAPSHOT
 
 * See [commits since version 2.2.2](https://github.com/smarkwal/jarhc/compare/v2.2.2...master).
 
