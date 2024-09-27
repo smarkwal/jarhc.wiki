@@ -1,7 +1,7 @@
 JarHC is available as command line application:
 
 ```
-java -jar jarhc-with-deps.jar [options] <artifact> [<artifact>]*
+java -jar jarhc-app.jar [options] <artifact> [<artifact>]*
 ```
 
 ### Arguments
