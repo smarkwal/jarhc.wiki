@@ -6,6 +6,7 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 
 #### Version 3.0.0-SNAPSHOT
 
+* Feature: Add command line options `--repository-url`, `--repository-username`, and `--repository-password` to configure a custom Maven repository.
 * Change: Release: The fat/uber JAR `jarhc-<version>-with-deps.jar` has been renamed to `jarhc-<version>-app.jar`.
 * Change: Reports: Rename first column from "JAR file" to "Artifact". Show artifact name instead of JAR file name in first column. Try to extract artifact name and version from JAR file name if Maven coordinates are unknown.
 * Change: JAR Files: Add new column "Version" with artifact version number.
@@ -13,6 +14,7 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 * Change: JAR Files: Rename column "Artifact coordinates" to "Coordinates".
 * Change: JAR Files: If there are multiple artifacts with the same checksum, include them all in column "Coordinates". Prefer artifact coordinates given as command line argument.
 * Change: Dependencies: Prefer artifact coordinates given as command line argument.
+* Change: HTML Report: Create HTML links to Maven Central for artifact coordinates.
 * Change: Print short error message instead of exception stack trace on Maven Search API timeout.
 * Change: Dependencies: Migrate from Maven Aether to Maven Artifact Resolver.
 * See [commits since version 2.2.2](https://github.com/smarkwal/jarhc/compare/v2.2.2...master).

@@ -153,6 +153,16 @@ Default: "ParentLast"
 
 Example: `--strategy ParentFirst`
 
+#### Custom Maven repository
+
+```
+--repository-url <url>
+--repository-username <username>
+--repository-password <password>
+```
+
+Specify a custom Maven repository URL. Username and password are optional.
+
 #### JAR file names
 
 ```
