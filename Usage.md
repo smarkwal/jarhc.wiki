@@ -73,7 +73,9 @@ If the list of sections is prefixed with '-' the given sections are excluded. Ex
 Sections:
 
 * jf - JAR Files
-* m - Modules
+* jm - JAR Manifests
+* m  - JPMS Modules
+* ob - OSGi Bundles
 * cv - Class Versions
 * jd - JAR Dependencies
 * d  - Dependencies
