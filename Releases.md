@@ -15,6 +15,8 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 * Change: JAR Files: If there are multiple artifacts with the same checksum, include them all in column "Coordinates". Prefer artifact coordinates given as command line argument.
 * Change: Dependencies: Prefer artifact coordinates given as command line argument.
 * Change: HTML Report: Create HTML links to Maven Central for artifact coordinates.
+* Change: HTML Report: Highlight code-like text with a different color.
+* Change: HTML Report: Increase line height for better readability.
 * Change: Print short error message instead of exception stack trace on Maven Search API timeout.
 * Change: Dependencies: Migrate from Maven Aether to Maven Artifact Resolver.
 * See [commits since version 2.2.2](https://github.com/smarkwal/jarhc/compare/v2.2.2...master).
@@ -53,9 +55,11 @@ The latest version can be downloaded from [Releases](https://github.com/smarkwal
 JarHC 2.0.0 requires at least Java 11. It does not run on Java 8 anymore.
 
 However, Java 8 projects can still be analyzed with the following options:
+
 ```
 --release 8 --runtime <JAVA_HOME>/jre/lib
 ```
+
 where `<JAVA_HOME>` is the path to a Java 8 installation.
 
 * Change: JarHC 2.0.0 requires at least Java 11.
