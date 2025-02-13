@@ -77,6 +77,7 @@ Sections:
 * m  - JPMS Modules
 * ob - OSGi Bundles
 * cv - Class Versions
+* u  - Updates
 * jd - JAR Dependencies
 * d  - Dependencies
 * p  - Packages
