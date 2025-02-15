@@ -36,15 +36,15 @@ Enable verbose output.
 -o <file> | --output <file>
 ```
 Report file path. If this option is not present, the report is printed to STDOUT.
-This option can be specified multiple times to generate multiple reports with different formats:
-
-Note: If a file is specified but no format, JarHC tries to guess the format based on the filename extension:
+This option can be specified multiple times to generate multiple reports with different formats.
+JarHC tries to guess the format based on the filename extension:
 
 * *.txt -> text report
 * *-list.txt -> list report
 * *.html -> HTML report
+* *.json -> JSON report
 
-Example: `-o report.html -o report.txt -o report-list.txt`
+Example: `-o report.html -o report.txt -o report-list.txt -o report.json`
 
 #### Report title
 
