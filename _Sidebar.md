@@ -10,6 +10,3 @@
 * [License](https://github.com/smarkwal/jarhc/wiki/License)
 * [Development](https://github.com/smarkwal/jarhc/wiki/Development)
 * [Developers](https://github.com/smarkwal/jarhc/wiki/Developers)
-
-[jarhc.org](http://jarhc.org) | 
-[@JarHealthCheck](https://twitter.com/JarHealthCheck)
