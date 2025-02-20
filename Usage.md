@@ -182,15 +182,6 @@ You can also combine the two options, in which case JarHC will generate a JAR fi
 
 Those options only have an impact on the JAR file names as they are shown in the report. The actual JAR files on disk are of course not renamed.
 
-#### Order of JAR files
-
-```
---sort-rows
-```
-This option can be used to sort the rows in the report. 
-By default, JAR files are listed in the order they are found on the classpath. 
-This option can be used to sort the JAR files alphabetically.
-
 #### Ignore missing annotations
 
 ```
