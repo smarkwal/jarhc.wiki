@@ -166,22 +166,6 @@ Example: `--strategy ParentFirst`
 
 Specify a custom Maven repository URL. Username and password are optional.
 
-#### JAR file names
-
-```
---remove-version
---use-artifact-name
-```
-Those two options can be used to "normalize" the JAR file names. This is useful if you later want to compare/diff two reports which were created with different versions of some libraries. 
-
-With "--remove-version", JarHC will try to remove the version number from the JAR file name. Example: "asm-tree-7.0.jar" becomes "asm-tree.jar". Note that the algorithm used to find and remove a version number is fuzzy. If third-party developers use non-standard version number schemes, JarHC may fail to remove the complete version number.
-
-With "--use-artifact-name", JarHC will re-generate the JAR file name from the artifact coordinates (if available). Example: "l4j-127.jar" may become "log4j-1.2.7.jar".
-
-You can also combine the two options, in which case JarHC will generate a JAR file name based on the artifact ID but without version number. Example: "l4j-127.jar" may become "log4j.jar".
-
-Those options only have an impact on the JAR file names as they are shown in the report. The actual JAR files on disk are of course not renamed.
-
 #### Ignore missing annotations
 
 ```
