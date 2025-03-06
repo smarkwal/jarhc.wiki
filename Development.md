@@ -2,7 +2,7 @@
 
 #### Full build
 
-The Gradle build requires at least Java 11.
+The Gradle build requires at least Java 17.
 
 Check if Java is installed and which version is used by default:
 
@@ -10,10 +10,10 @@ Check if Java is installed and which version is used by default:
 java -version
 ```
 
-If needed, set `JAVA_HOME` to an installation of Java 11 or greater:
+If needed, set `JAVA_HOME` to an installation of Java 17 or greater:
 
 ```shell
-JAVA_HOME=/opt/java/jdk-11
+JAVA_HOME=/opt/java/jdk-17
 ```
 
 Then, run a full build with Gradle Wrapper:
