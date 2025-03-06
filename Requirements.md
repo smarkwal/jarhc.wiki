@@ -9,4 +9,4 @@ Note: JarHC is able to analyze Java classes compiled for Java 1.0 to Java 17, in
 
 #### Build
 
-* Building JarHC with Gradle requires at least Java 17.
+* Building JarHC with Gradle requires at least Java 17. See [Development](Development.md) for details.
