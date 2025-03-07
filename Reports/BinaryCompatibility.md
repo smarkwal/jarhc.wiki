@@ -4,4 +4,4 @@ Validates superclass and interface contracts, method calls, and field access. Re
 
 ![Binary Compatibilitu](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-binary-compatibility.png?raw=true)
 
-Next: [Blacklist](Blacklist.md)
+Next: [Blacklist](https://github.com/smarkwal/jarhc/wiki/Reports/Blacklist)

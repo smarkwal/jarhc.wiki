@@ -8,4 +8,4 @@ Also checks how "similar" duplicate and shadowed Java classes are (exact copy, s
 
 ![Duplicate Classes](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-duplicate-classes.png?raw=true)
 
-Next: [Binary Compatibility](BinaryCompatibility.md)
+Next: [Binary Compatibility](https://github.com/smarkwal/jarhc/wiki/Reports/BinaryCompatibility)

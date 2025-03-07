@@ -6,4 +6,4 @@ Lists direct dependencies as declared in POM files and analyzes whether these de
 
 ![Dependencies](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-dependencies.png?raw=true)
 
-Next: [Duplicate Classes](DuplicateClasses.md)
+Next: [Duplicate Classes](https://github.com/smarkwal/jarhc/wiki/Reports/DuplicateClasses)
