@@ -35,7 +35,7 @@ JarHC - JAR Health Check 1.7
 
 Let's analyze the open-source library **ASM Commons 7.0** which is one artifact of [ASM](https://asm.ow2.io/).
 
-The official Maven/Gradle artifact coordinates for ASM Commons 7.0 is `org.ow2.asm:asm-commons:7.0`.
+The official Maven artifact coordinates for ASM Commons 7.0 is `org.ow2.asm:asm-commons:7.0`.
 Pass this to JarHC:
 
 ```

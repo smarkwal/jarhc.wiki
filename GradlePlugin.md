@@ -1,4 +1,4 @@
-### Gradle Plugin
+# Gradle Plugin
 
 JarHC is available as a Gradle plugin. It can be used to analyze the dependencies of a Gradle project.
 

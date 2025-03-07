@@ -6,8 +6,9 @@ java -jar jarhc-app.jar [options] <artifact> [<artifact>]*
 
 ### Arguments
 
-`<artifact>` is an absolute or relative path to a JAR file, a WAR file, a JMOD file, a directory with JAR, WAR, and JMOD files, or Maven artifact coordinates of the form `"<GroupID>:<ArtifactID>:<Version>"`. In case of a directory, all files found in that directory and any subdirectories (recursive) are included in the analysis.
-
+`<artifact>` is an absolute or relative path to a JAR file, a WAR file, a JMOD file, a directory with JAR, WAR, and JMOD files,
+Maven artifact coordinates of the form `"<GroupID>:<ArtifactID>:<Version>"`, or the name of an artifact collection.
+In case of a directory, all files found in that directory and any subdirectories (recursive) are included in the analysis.
 If `<artifact>` is a path to a WAR file, JarHC includes all JAR files from `/WEB-INF/lib` folder in the analysis.
 
 ### Options
@@ -33,64 +34,64 @@ Enable verbose output.
 #### Report file path
 
 ```
--o <file> | --output <file>
+--output <file>
 ```
+
 Report file path. If this option is not present, the report is printed to STDOUT.
 This option can be specified multiple times to generate multiple reports with different formats.
 JarHC tries to guess the format based on the filename extension:
 
-* *.txt -> text report
-* *-list.txt -> list report
-* *.html -> HTML report
-* *.json -> JSON report
+* `*.html` -> HTML report
+* `*.txt` -> text report
+* `*-list.txt` -> list report
+* `*.json` -> JSON report
 
-Example: `-o report.html -o report.txt -o report-list.txt -o report.json`
+Example: `--output report.html --output report.txt --output report-list.txt --output report.json`
 
 #### Report title
 
 ```
--t <title> | --title <title>
+--title <title>
 ```
+
 Report title.
 
 Default: "JAR Health Check Report".
 
-Example: `-t "MyApp 1.0"`
+Example: `--title "MyApp 1.0"`
 
 #### Report sections
 
 ```
--s <sections> | --sections <sections>
+--sections <sections>
 ```
+
 List of sections to include in the report.
 
 Default: [none] (include all sections).
 
-Example: `-s "jf,cv,jd"`
+Example: `--sections "jf,d"`
 
-If the list of sections is prefixed with '-' the given sections are excluded. Example: `-s "-p,bc,bl"`
+If the list of sections is prefixed with '-' the given sections are excluded. Example: `--sections "-jm,m,ob,jr"`
 
 Sections:
 
-* jf - JAR Files
-* jm - JAR Manifests
-* m  - JPMS Modules
-* ob - OSGi Bundles
-* cv - Class Versions
-* u  - Updates
-* jd - JAR Dependencies
-* d  - Dependencies
-* p  - Packages
-* dc - Duplicate Classes
-* bc - Binary Compatibility
-* bl - Blacklist
-* jr - Java Runtime
+* `jf` - JAR Files
+* `d` - Dependencies
+* `dc` - Duplicate Classes
+* `bc` - Binary Compatibility
+* `bl` - Blacklist
+* `jm` - JAR Manifests
+* `m` - JPMS Modules
+* `ob` - OSGi Bundles
+* `jr` - Java Runtime
 
 #### Skip empty sections
 
 ```
 --skip-empty
 ```
+
 Empty sections will not be included in the report.
 
 Example:
@@ -107,7 +108,7 @@ Other sections are never empty.
 #### Release
 
 ```
--r <number> | --release <number>
+--release <number>
 ```
 
 Specify the Java release used when loading classes and resources from multi-release JAR files.
@@ -121,20 +122,23 @@ Example: `--release 11`
 #### Classpath
 
 ```
--cp <path> | --classpath <path>
+--classpath <artifact>[,<artifact>]*
 ```
 
-Instead of passing JAR files as arguments, you can also use the option "--classpath". As for arguments, this option supports passing a JAR file, a directory with JAR files, a WAR file, or Maven artifact coordinates.
+Instead of passing Java artifacts as arguments, you can also use the option "--classpath".
+As for arguments, this option supports passing JAR files, WAR files, JMOD files, Maven artifact coordinates, or artifact collections.
+This option can also be used multiple times to add multiple Java artifacts.
 
 Example: `--classpath myapp-1.0.jar,mylib-1.0.jar,libs`
 
 #### Provided and runtime classpath
 
 ```
---provided <path>
---runtime <path>
+--provided <artifact>[,<artifact>]*
+--runtime <artifact>[,<artifact>]*
 ```
-Specify additional paths to JAR files or directories with JAR files handled as "provided" or "runtime" (JDK/JRE) libraries. Those JAR files are not analyzed, but references to them are validated. 
+
+Specify additional paths to JAR files or directories with JAR files handled as "provided" or "runtime" (JDK/JRE) libraries. Those JAR files are not analyzed, but references to them are validated.
 
 The value for these options can be a single JAR file, a single directory, or a comma-separated list of JAR files and/or directories. These options can also be used multiple times to add multiple JAR files or directories.
 
@@ -165,12 +169,14 @@ Example: `--strategy ParentFirst`
 ```
 
 Specify a custom Maven repository URL. Username and password are optional.
+These values can also be set in a JarHC Properties file (see below).
 
 #### Ignore missing annotations
 
 ```
 --ignore-missing-annotations
 ```
+
 Binary Compatibility will not report an issue if no class definition is found for an annotation.
 
 This can be used to suppress warnings if libraries make heavy use of annotations for code analysis like @NonNull or @SuppressFBWarnings.
@@ -180,6 +186,7 @@ This can be used to suppress warnings if libraries make heavy use of annotations
 ```
 --ignore-exact-copy
 ```
+
 Duplicate Classes section does not list classes and resources which are identical.
 
 #### Path to cache directory
@@ -187,6 +194,7 @@ Duplicate Classes section does not list classes and resources which are identica
 ```
 --data <path>
 ```
+
 Specify the path to a local data directory used to cache information about artifacts.
 The special value "TEMP" can be used to create a temporary data directory.
 If this option is not present, JarHC will check if environment variable `JARHC_DATA` is set and use its value.
@@ -209,6 +217,7 @@ Empty lines and lines starting with '#' are ignored.
 Use '${...}' to reference environment variables.
 
 Example options file:
+
 ```
 --title MyApp 1.0
 --classpath myapp-1.0.jar,mylib-1.0.jar,libs
@@ -217,6 +226,55 @@ Example options file:
 --output report.html
 ```
 
+### JarHC Properties files
+
+Some JarHC options can be set in a JarHC Properties file. JarHC automatically loads properties from the following paths:
+
+* `./jarhc.properties`
+* `~/.jarhc/jarhc.properties`
+
+Supported properties:
+
+* `repository.url`
+* `repository.username`
+* `repository.password`
+* `collection.<name>` (custom artifact collections, see below)
+
+Example file:
+
+```properties
+repository.url=https://repo.example.com/maven
+repository.username=read-only
+repository.password=secret
+```
+
+### Artifact collections
+
+An artifact collection is a named list for one or more Java artifacts.
+It is a kind of "alias" for a frequently used set of artifacts.
+
+Custom collections can be defined in JarHC Properties files:
+
+```properties
+collection.<name>=<artifact>[,<artifact>]*`
+```
+
+Example file:
+
+```properties
+collection.servlet-6.0=jakarta.servlet:jakarta.servlet-api:6.0.0
+collection.slf4j=org.slf4j:slf4j-api:2.0.17,org.slf4j:slf4j-simple:2.0.17
+collection.jdk-8=/opt/jdk-8/jre/lib/rt.jar
+```
+
+Such collections can then be used as arguments to JarHC:
+
+```shell
+java -jar jarhc-app.jar --classpath servlet-6.0 --provided slf4j --runtime jdk-8 [...]
+```
+
+Every collection name will be replaced with the list of artifacts in that collection.
+
 ### Java System Properties
 
 A set of low-level options can be set using Java System Properties.
@@ -224,26 +282,30 @@ A set of low-level options can be set using Java System Properties.
 #### HTTP client for Maven Search API
 
 URL pattern with `%s` as placeholder for checksum:
-```
-jarhc.search.url = https://search.maven.org/solrsearch/select?q=1:%%22%s%%22&rows=20&wt=json
+
+```properties
+jarhc.search.url=https://search.maven.org/solrsearch/select?q=1:%%22%s%%22&rows=20&wt=json
 ```
 
 Timeout in seconds:
-```
-jarhc.search.timeout = 65
+
+```properties
+jarhc.search.timeout=65
 ```
 
 Important: The Maven Search API often requires 15, 30, or even 45 seconds to respond.
 If the timeout is too short, JarHC may not find the artifact.
 
 HTTP request header "User-Agent":
-```
-jarhc.search.headers.User-Agent = Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:129.0) Gecko/20100101 Firefox/129.0
+
+```properties
+jarhc.search.headers.User-Agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:129.0) Gecko/20100101 Firefox/129.0
 ```
 
 The above default User-Agent value is from a Firefox browser on Ubuntu Linux in September 2024.
 
 Additional HTTP request headers:
-```
-jarhc.search.headers.<NAME> = <VALUE>
+
+```properties
+jarhc.search.headers.<NAME>=<VALUE>
 ```

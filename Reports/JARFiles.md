@@ -17,4 +17,4 @@ List of JAR files found in classpath with the following information:
 
 ![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-jar-files.png?raw=true)
 
-Next: [Dependencies](Dependencies.md)
+Next: [Dependencies](https://github.com/smarkwal/jarhc/wiki/Reports/Dependencies)

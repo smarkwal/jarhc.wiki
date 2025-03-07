@@ -2,4 +2,4 @@
 
 TODO: Describe report section.
 
-Next: [JPMS Modules](JPMSModules.md)
+Next: [JPMS Modules](https://github.com/smarkwal/jarhc/wiki/Reports/JPMSModules)

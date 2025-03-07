@@ -18,4 +18,4 @@ Checks for executable files bundled as resources:
 
 ![Blacklist](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-blacklist.png?raw=true)
 
-Next: [JAR Manifests](JARManifests.md)
+Next: [JAR Manifests](https://github.com/smarkwal/jarhc/wiki/Reports/JARManifests)

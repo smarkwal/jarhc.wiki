@@ -4,4 +4,4 @@ Extract JPMS module information from all JAR files from `module-info.class` file
 
 ![JPMS Modules](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-jpms-modules.png?raw=true)
 
-Next: [OSGi Bundles](OSGiBundles.md)
+Next: [OSGi Bundles](https://github.com/smarkwal/jarhc/wiki/Reports/OSGiBundles)
