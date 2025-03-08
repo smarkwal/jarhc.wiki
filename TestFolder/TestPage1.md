@@ -12,6 +12,10 @@
 
 [[https://github.com/smarkwal/jarhc/blob/master/docs/report-section-jar-files.png|alt=JARFiles]]
 
+### Proposed format (with space in alt text)
+
+[[https://github.com/smarkwal/jarhc/blob/master/docs/report-section-jar-files.png|alt=JAR Files]]
+
 ## Links
 
 ### Wiki page name in same folder
@@ -44,6 +48,3 @@
 [Test Page 2](https://github.com/smarkwal/jarhc/wiki/TestPage2) **OK**
 [Test Page 3](https://github.com/smarkwal/jarhc/wiki/TestPage3) **OK**
 
-[Test Page 1](https://github.com/smarkwal/jarhc/wiki/TestFolder/TestPage1) **OK**
-[Test Page 2](https://github.com/smarkwal/jarhc/wiki/TestFolder/TestPage2) **OK**
-[Test Page 3](https://github.com/smarkwal/jarhc/wiki/TestFolder/SubFolderTestPage3) **OK**
