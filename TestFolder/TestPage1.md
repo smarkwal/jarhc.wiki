@@ -18,84 +18,66 @@
 
 ### Relative path to page in same folder
 
-With file extension: **Create new page**
+[Test Page 2](TestPage2.md) **Create new page**
 
-[Test Page 2](TestPage2.md)
-
-Without file extension:
-
-[Test Page 2](TestPage2)
+[Test Page 2](TestPage2) **OK**
 
 ### Relative path to page in parent folder
 
-With file extension:
-
 [Home](../Home.md) **Not found**
-
-Without file extension:
 
 [Home](../Home) **Not found**
 
 ### Relative path to page in subfolder
 
-With file extension:
-
 [Test Page 3](SubFolder/TestPage3.md) **Create new page**
-
-Without file extension:
 
 [Test Page 3](SubFolder/TestPage3) **Create new page**
 
 ### Absolute path to page in same folder
 
-With file extension: **Not found**
+[Test Page 2](/TestFolder/TestPage2.md) **Not found**
 
-[Test Page 2](/TestFolder/TestPage2.md)
-
-Without file extension: **Not found**
-
-[Test Page 2](/TestFolder/TestPage2)
+[Test Page 2](/TestFolder/TestPage2) **Not found**
 
 ### Absolute path to page in parent folder
 
-With file extension:
-
 [Home](/Home.md) **Not found**
 
-Without file extension:
-
-[Home](/Home) **????**
+[Home](/Home) **Not found**
 
 ### Absolute path to page in subfolder
 
-With file extension:
-
 [Test Page 3](/TestFolder/SubFolder/TestPage3.md) **Not found**
-
-Without file extension:
 
 [Test Page 3](/TestFolder/SubFolder/TestPage3) **Not found**
 
 ### Wiki page name in same folder
 
-[[TestPage2]]
+[[TestPage2]] **OK**
 
-[[TestPage2|Test Page 2]]
+[[TestPage2|Test Page 2]] **Create new page**
 
-[[Test Page 2|TestPage2]]
+[[Test Page 2|TestPage2]] **OK**
+
+[Test Page 3](TestPage2) **?????**
 
 ### Wiki page name in parent folder
 
-[[Home]]
+[[Home]] **OK**
 
-[[Home|Home Text]]
+[[Home|Home Text]] **Create new page**
 
-[[Home Text|Home]]
+[[Home Text|Home]] **OK**
+
+[Home](Home) **?????**
 
 ### Wiki page name in subfolder
 
-[[TestPage3]]
+[[TestPage3]] **OK**
 
-[[TestPage3|Test Page 3]]
+[[TestPage3|Test Page 3]] **Create new page**
 
-[[Test Page 3|TestPage3]]
+[[Test Page 3|TestPage3]] **OK**
+
+[Test Page 3](TestPage3) **?????**
