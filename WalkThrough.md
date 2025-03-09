@@ -2,17 +2,17 @@
 
 ### Prepare
 
-Make sure that you have Java 11 or 17 installed:
+Make sure that you have Java 11, 17, or 21 installed:
 
 ```
 java -version
 ```
 
-With [OpenJDK 11 from Eclipse Temurin](https://adoptium.net/?variant=openjdk11&jvmVariant=hotspot), it should print something like this:
+With [OpenJDK 17 from Eclipse Temurin](https://adoptium.net/de/temurin/releases/?version=17), it should print something like this:
 ```
-openjdk version "11.0.13" 2021-10-19
-OpenJDK Runtime Environment Temurin-11.0.13+8 (build 11.0.13+8)
-OpenJDK 64-Bit Server VM Temurin-11.0.13+8 (build 11.0.13+8, mixed mode)
+openjdk 17.0.12 2024-07-16
+OpenJDK Runtime Environment Temurin-17.0.12+7 (build 17.0.12+7)
+OpenJDK 64-Bit Server VM Temurin-17.0.12+7 (build 17.0.12+7, mixed mode, sharing)
 ```
 
 ### Download and test

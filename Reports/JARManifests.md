@@ -1,5 +1,5 @@
 # JAR Manifests
 
-TODO: Describe report section.
+> **TODO**<br/>Add description.
 
 Next: [JPMS Modules](JPMSModules)

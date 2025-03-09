@@ -1,5 +1,5 @@
 # OSGi Bundles
 
-TODO: Describe report section.
+> **TODO**<br/>Add description.
 
 Next: [Java Runtime](JavaRuntime)

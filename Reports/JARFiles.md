@@ -2,10 +2,11 @@
 
 List of JAR files found in classpath with the following information:
 
-    TODO: Java versions for which the Java classes in the JAR files have been compiled. This allows you to find the "minimum Java version" required to run all classes.
-    TODO: * List of packages per JAR file.
-          * Checks for split packages: packages found in multiple JAR files.
-          * Checks for "fat JARs": JARs with a mix of very different packages, potentially because multiple JAR files have been merged.
+> **TODO**<br/>Update description.<br/><br/>
+> Java versions for which the Java classes in the JAR files have been compiled. This allows you to find the "minimum Java version" required to run all classes.
+>List of packages per JAR file.
+>Checks for split packages: packages found in multiple JAR files.
+>Checks for "fat JARs": JARs with a mix of very different packages, potentially because multiple JAR files have been merged.
 
 * File size
 * Number of Java classes in JAR file
