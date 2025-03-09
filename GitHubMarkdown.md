@@ -61,10 +61,10 @@ Important: It does not matter whether Wiki page is saved in a subdirectory.
 ### Link to section in same page
 
 ```markdown
-[Embedded images](#embedded-images)
+[Collapsed section](#collapsed-section)
 ```
 
-[Embedded images](#embedded-images)
+[Collapsed section](#collapsed-section)
 
 ---
 
@@ -125,15 +125,17 @@ Add any kind of content here.
 
 </details>
 
-### Diagram
+---
+
+## Diagram
 
 ````markdown
 ```mermaid
 graph TD
-    A-->B
-    A-->C
-    B-->D
-    C-->D
+    A --> B
+    A --> C
+    B --> D
+    C --> D
 ```
 ````
 
