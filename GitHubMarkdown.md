@@ -2,6 +2,24 @@
 
 This is a cheatsheet for Markdown syntax which works in GitHub Wiki <u>and</u> IntelliJ Markdown preview.
 
+## Text
+
+```markdown
+**Bold**
+*Italic*
+<u>Underline</u>
+~~Strikethrough~~
+<sup>Superscript</sup>
+<sub>Subscript</sub>
+```
+
+**Bold**<br/>
+*Italic*<br/>
+<u>Underline</u><br/>
+~~Strikethrough~~<br/>
+<sup>Superscript</sup><br/>
+<sub>Subscript</sub>
+
 ## Image
 
 ```markdown
