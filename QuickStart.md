@@ -37,9 +37,7 @@ Compare two JarHC reports:
 
 ```shell
 java -jar jarhc.jar \
-     --diff \
-     --input1 report-v1.html \
-     --input2 report-v2.html \
+     --diff report-v1.html report-v2.html \
      --title "Compare V1 and V2" \
      --output report-diff.html \
 ```
