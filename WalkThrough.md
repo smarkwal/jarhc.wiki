@@ -28,7 +28,7 @@ java -jar jarhc.jar --version
 It should print the current version of JarHC, for example:
 
 ```
-JarHC - JAR Health Check 1.7
+JarHC - JAR Health Check 3.0.0
 ```
 
 ### Your first analysis
@@ -45,8 +45,8 @@ java -jar jarhc.jar org.ow2.asm:asm-commons:7.0
 The output is text report with over 500 lines, starting like this:
 
 ```
-JarHC - JAR Health Check 1.7
-============================
+JarHC - JAR Health Check 3.0.0
+==============================
 
 Load JAR files ...
 Scan JAR files ...
@@ -60,10 +60,10 @@ JAR Files
 ---------
 List of JAR files found in classpath.
 
-JAR file            | Size    | Classes | Resources | Checksum (SHA-1)                         | Artifact coordinates
---------------------+---------+---------+-----------+------------------------------------------+----------------------------
-asm-commons-7.0.jar | 78.0 KB | 32      | 0         | 478006d07b7c561ae3a92ddc1829bca81ae0cdd1 | org.ow2.asm:asm-commons:7.0
-Classpath           | 78.0 KB | 32      | 0         | -                                        | -
+Artifact    | Version | Source                      | Size    | Multi-release | Java version (classes) | Resources | Packages                  | Checksum (SHA-1)                         | Coordinates                 | Issues
+------------+---------+-----------------------------+---------+---------------+------------------------+-----------+---------------------------+------------------------------------------+-----------------------------+-------
+asm-commons | 7.0     | org.ow2.asm:asm-commons:7.0 | 78.0 KB | No            | Java 5 (32)            | 0         | org.objectweb.asm.commons | 478006d07b7c561ae3a92ddc1829bca81ae0cdd1 | org.ow2.asm:asm-commons:7.0 |
+Classpath   | -       | -                           | 78.0 KB | -             | Java 5 (32)            | 0         | 1                         | -                                        | -                           | -
 
 [...]
 ```
@@ -72,13 +72,12 @@ Classpath           | 78.0 KB | 32      | 0         | -                         
 
 Use the option `--output <file>` to store the report in a file.
 
-You can choose to generate an **HTML report** or a **text report**.
+You can choose to generate an **HTML report**, a **text report**, or a **JSON report**.
 
 * If you give the file a `.html` extension, the report will be in HTML format. 
 HTML reports are usually easier to read for humans.
 * If you give the file a `.txt` extension, you will get a text report like above.
-Text reports are more useful if you plan to use commands like `diff` to compare reports.
-For example if you run JarHC for different versions of a library or different versions of Java.
+* If you give the file a `.json` extension, you will get a report in JSON format.
 
 You can also override the default report title "JAR Health Check Report" using the option `--title <text>`. 
 Note that you will have to wrap the title in quotes if it contains spaces or other special characters.

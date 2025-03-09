@@ -1,6 +1,6 @@
 **[JarHC - JAR Health Check](https://github.com/smarkwal/jarhc/wiki)**
 
-* [QuickStart](QuickStart)
+* [Quick-start](QuickStart)
 * [Usage](Usage)
 * [Walk-through](WalkThrough)
 * [Gradle Plugin](GradlePlugin)
