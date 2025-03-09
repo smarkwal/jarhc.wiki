@@ -72,7 +72,7 @@ Then, run a full build with Gradle Wrapper:
 ./gradlew :jarhc:build
 ```
 
-To run a build without unit and integration tests:
+To run a build without tests:
 
 ```shell
 ./gradlew :jarhc:build -Pskip.tests
@@ -87,7 +87,7 @@ To run the release tests:
 To run the benchmarks:
 
 ```shell
-./gradlew :jarhc-benchmarks:runBenchmarks
+./gradlew :jarhc:jmh
 ```
 
 ### Sonar analysis
