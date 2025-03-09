@@ -2,6 +2,20 @@
 
 This is a cheatsheet for Markdown syntax which works in GitHub Wiki <u>and</u> IntelliJ Markdown preview.
 
+## URLs to files in repository
+
+**URL to GitHub Pages (files in `/docs`)**
+
+`https://smarkwal.github.io/jarhc/...`
+
+Example: https://smarkwal.github.io/jarhc/jarhc-logo.png
+
+**URL to a file anywhere in the repository**
+
+`https://github.com/smarkwal/jarhc/blob/master/...?raw=true`
+
+Example: https://smarkwal.github.io/jarhc/jarhc-logo.png?raw=true
+
 ## Text
 
 ```markdown
@@ -23,18 +37,18 @@ This is a cheatsheet for Markdown syntax which works in GitHub Wiki <u>and</u> I
 ## Image
 
 ```markdown
-![JarHC Logo](https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true)
+![JarHC Logo](https://smarkwal.github.io/jarhc/jarhc-logo.png)
 ```
 
-![JarHC Logo](https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true)
+![JarHC Logo](https://smarkwal.github.io/jarhc/jarhc-logo.png)
 
 Resized image:
 
 ```markdown
-<img src="https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true" alt="JarHC Logo" width="150"/>
+<img src="https://smarkwal.github.io/jarhc/jarhc-logo.png" alt="JarHC Logo" width="150"/>
 ```
 
-<img src="https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true" alt="JarHC Logo" width="150"/>
+<img src="https://smarkwal.github.io/jarhc/jarhc-logo.png" alt="JarHC Logo" width="150"/>
 
 ---
 

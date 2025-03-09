@@ -88,12 +88,12 @@ So, to generate an HTML report for ASM Commons 7.0:
 java -jar jarhc.jar org.ow2.asm:asm-commons:7.0 --output asm-commons-7.0.html --title "ASM Commons 7.0"
 ```
 
-You can look at the result here: [asm-commons-7.0.html](https://smarkwal.github.io/jarhc/example-report-asm-commons-7.0.html)
+You can look at the result here: [asm-commons-7.0.html](https://smarkwal.github.io/jarhc/wiki/reports/asm-commons-7.0/report.html)
 
 ### Add more artifacts
 
 Many of the sections in the above HTML report are rather short. 
-Not so the section ["Binary Compatibility"](https://smarkwal.github.io/jarhc/example-report-asm-commons-7.0.html#BinaryCompatibility).
+Not so the section ["Binary Compatibility"](https://smarkwal.github.io/jarhc/wiki/reports/asm-commons-7.0/report.html#BinaryCompatibility).
 This section is full of issues like these:
 
 * `Interface not found: org.objectweb.asm.Opcodes`
@@ -103,7 +103,7 @@ This section is full of issues like these:
 
 What JarHC is telling you here is that the Java classes in `asm-commons-7.0.jar` contain references to these classes, but these classes are not included in ASM Commons 7.0.
 
-The explanation for this is found in section ["Dependencies"](https://smarkwal.github.io/jarhc/example-report-asm-commons-7.0.html#Dependencies):
+The explanation for this is found in section ["Dependencies"](https://smarkwal.github.io/jarhc/wiki/reports/asm-commons-7.0/report.html#Dependencies):
 
 ```
 Dependencies
@@ -138,7 +138,7 @@ To add artifacts to the classpath, just add their coordinates to your JarHC comm
 java -jar jarhc.jar org.ow2.asm:asm-commons:7.0 org.ow2.asm:asm:7.0 org.ow2.asm:asm-tree:7.0 org.ow2.asm:asm-analysis:7.0
 ```
 
-The [HTML report](https://smarkwal.github.io/jarhc/example-report-asm-7.0.html) now contains an empty section "Binary Compatibility" (no issues found).
+The [HTML report](https://smarkwal.github.io/jarhc/wiki/reports/asm-7.0/report.html) now contains an empty section "Binary Compatibility" (no issues found).
 
 #### Add artifacts as provided
 
@@ -152,7 +152,7 @@ You can make the command line a little shorter if you pass all provided artifact
 java -jar jarhc.jar org.ow2.asm:asm-commons:7.0 --provided org.ow2.asm:asm:7.0,org.ow2.asm:asm-tree:7.0,org.ow2.asm:asm-analysis:7.0
 ```
 
-The [HTML report](https://smarkwal.github.io/jarhc/example-report-asm-7.0-provided.html) looks very similar, except that all the sections only list issues found for ASM Commons 7.0.
+The [HTML report](https://smarkwal.github.io/jarhc/wiki/reports/asm-7.0-provided/report.html) looks very similar, except that all the sections only list issues found for ASM Commons 7.0.
 
 #### Classpath vs. provided
 

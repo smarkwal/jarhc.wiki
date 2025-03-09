@@ -2,6 +2,6 @@
 
 Validates superclass and interface contracts, method calls, and field access. Reports missing classes, methods, or fields, and validates access permissions.
 
-![Binary Compatibilitu](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-binary-compatibility.png?raw=true)
+![Binary Compatibilitu](https://smarkwal.github.io/jarhc/wiki/images/report-section-binary-compatibility.png)
 
-Next: [Blacklist](https://github.com/smarkwal/jarhc/wiki/Reports/Blacklist)
+Next: [Blacklist](Blacklist)

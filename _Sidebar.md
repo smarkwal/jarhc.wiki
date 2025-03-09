@@ -1,20 +1,20 @@
 **[JarHC - JAR Health Check](https://github.com/smarkwal/jarhc/wiki)**
 
-* [Usage](https://github.com/smarkwal/jarhc/wiki/Usage)
-* [Walk-through](https://github.com/smarkwal/jarhc/wiki/WalkThrough)
-* [Gradle Plugin](https://github.com/smarkwal/jarhc/wiki/GradlePlugin)
+* [Usage](Usage)
+* [Walk-through](WalkThrough)
+* [Gradle Plugin](GradlePlugin)
 * [Releases](https://github.com/smarkwal/jarhc/releases)
 
-**[Reports](https://github.com/smarkwal/jarhc/wiki/Reports)**
+**[Reports](Reports)**
 
-* [JAR Files](https://github.com/smarkwal/jarhc/wiki/Reports/JARFiles)
-* [Dependencies](https://github.com/smarkwal/jarhc/wiki/Reports/Dependencies)
-* [Duplicate Classes](https://github.com/smarkwal/jarhc/wiki/Reports/DuplicateClasses)
-* [Binary Compatibility](https://github.com/smarkwal/jarhc/wiki/Reports/BinaryCompatibility)
-* [Blacklist](https://github.com/smarkwal/jarhc/wiki/Reports/Blacklist)
-* [JAR Manifests](https://github.com/smarkwal/jarhc/wiki/Reports/JARManifests)
-* [JPMS Modules](https://github.com/smarkwal/jarhc/wiki/Reports/JPMSModules)
-* [OSGi Bundles](https://github.com/smarkwal/jarhc/wiki/Reports/OSGiBundles)
-* [Java Runtime](https://github.com/smarkwal/jarhc/wiki/Reports/JavaRuntime)
+* [JAR Files](JARFiles)
+* [Dependencies](Dependencies)
+* [Duplicate Classes](DuplicateClasses)
+* [Binary Compatibility](BinaryCompatibility)
+* [Blacklist](Blacklist)
+* [JAR Manifests](JARManifests)
+* [JPMS Modules](JPMSModules)
+* [OSGi Bundles](OSGiBundles)
+* [Java Runtime](JavaRuntime)
 
-**[Project](https://github.com/smarkwal/jarhc/wiki/Project)**
+**[Project](Project)**

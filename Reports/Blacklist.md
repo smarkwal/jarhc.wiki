@@ -16,6 +16,6 @@ Checks for executable files bundled as resources:
 * `*.bat`
 * `*.sh`
 
-![Blacklist](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-blacklist.png?raw=true)
+![Blacklist](https://smarkwal.github.io/jarhc/wiki/images/report-section-blacklist.png)
 
-Next: [JAR Manifests](https://github.com/smarkwal/jarhc/wiki/Reports/JARManifests)
+Next: [JAR Manifests](JARManifests)

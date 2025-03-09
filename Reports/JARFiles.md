@@ -15,6 +15,6 @@ List of JAR files found in classpath with the following information:
 * SHA-1 checksum
 * Maven artifact coordinates (if checksum is found on Maven Central)
 
-![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-jar-files.png?raw=true)
+![JAR Files](https://smarkwal.github.io/jarhc/wiki/images/report-section-jar-files.png)
 
-Next: [Dependencies](https://github.com/smarkwal/jarhc/wiki/Reports/Dependencies)
+Next: [Dependencies](Dependencies)

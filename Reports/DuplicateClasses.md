@@ -6,6 +6,6 @@
 
 Also checks how "similar" duplicate and shadowed Java classes are (exact copy, same API, or different API).
 
-![Duplicate Classes](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-duplicate-classes.png?raw=true)
+![Duplicate Classes](https://smarkwal.github.io/jarhc/wiki/images/report-section-duplicate-classes.png)
 
-Next: [Binary Compatibility](https://github.com/smarkwal/jarhc/wiki/Reports/BinaryCompatibility)
+Next: [Binary Compatibility](BinaryCompatibility)

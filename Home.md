@@ -1,4 +1,4 @@
-![JarHC Logo](https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true)
+![JarHC Logo](https://smarkwal.github.io/jarhc/jarhc-logo.png)
 
 # JarHC - JAR Health Check
 
@@ -60,12 +60,12 @@ JarHC analyzes these artifacts and generates a report for various aspects.
 
 ## Report sections
 
-* [JAR Files](https://github.com/smarkwal/jarhc/wiki/Reports/JARFiles) - Lists Java artifacts found on the classpath with information about their JAR files.
-* [Dependencies](https://github.com/smarkwal/jarhc/wiki/Reports/Dependencies) - Lists Maven dependencies, finds unsatisfied dependencies, and analyzes the binary code for hidden dependencies.
-* [Duplicate Classes](https://github.com/smarkwal/jarhc/wiki/Reports/DuplicateClasses) - Lists duplicate Java classes and resources found in Java artifacts on the classpath.
-* [Binary Compatibility](https://github.com/smarkwal/jarhc/wiki/Reports/BinaryCompatibility) - Validates every Java class on the classpath and checks whether it is binary-compatible other Java classes it depends on.
-* [Blacklist](https://github.com/smarkwal/jarhc/wiki/Reports/Blacklist) - Reports usage of dangerous, unsafe, unstable, or deprecated classes and methods.
-* [JAR Manifests](https://github.com/smarkwal/jarhc/wiki/Reports/JARManifests) - Lists information found in MANIFEST.MF files of the Java artifacts on the classpath.
-* [JPMS Modules](https://github.com/smarkwal/jarhc/wiki/Reports/JPMSModules) - Lists information about JPMS Modules (Java Platform Module System) found on the classpath.
-* [OSGi Bundles](https://github.com/smarkwal/jarhc/wiki/Reports/OSGiBundles) - Lists information about OSGi Bundles found on the classpath.
-* [Java Runtime](https://github.com/smarkwal/jarhc/wiki/Reports/JavaRuntime) - Lists information about the Java Runtime (JRE or JDK) used to run JarHC.
+* [JAR Files](JARFiles) - Lists Java artifacts found on the classpath with information about their JAR files.
+* [Dependencies](Dependencies) - Lists Maven dependencies, finds unsatisfied dependencies, and analyzes the binary code for hidden dependencies.
+* [Duplicate Classes](DuplicateClasses) - Lists duplicate Java classes and resources found in Java artifacts on the classpath.
+* [Binary Compatibility](BinaryCompatibility) - Validates every Java class on the classpath and checks whether it is binary-compatible other Java classes it depends on.
+* [Blacklist](Blacklist) - Reports usage of dangerous, unsafe, unstable, or deprecated classes and methods.
+* [JAR Manifests](JARManifests) - Lists information found in MANIFEST.MF files of the Java artifacts on the classpath.
+* [JPMS Modules](JPMSModules) - Lists information about JPMS Modules (Java Platform Module System) found on the classpath.
+* [OSGi Bundles](OSGiBundles) - Lists information about OSGi Bundles found on the classpath.
+* [Java Runtime](JavaRuntime) - Lists information about the Java Runtime (JRE or JDK) used to run JarHC.
