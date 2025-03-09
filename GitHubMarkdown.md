@@ -1,22 +1,62 @@
 # GitHub Markdown cheatsheet
 
-## Embedded images
+This is a cheatsheet for Markdown syntax which works in GitHub Wiki <u>and</u> IntelliJ Markdown preview.
+
+## Image
 
 ```markdown
-![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-jar-files.png?raw=true)
+![JarHC Logo](https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true)
 ```
 
-![JAR Files](https://github.com/smarkwal/jarhc/blob/master/docs/report-section-jar-files.png?raw=true)
+![JarHC Logo](https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true)
+
+Resized image:
+
+```markdown
+<img src="https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true" alt="JarHC Logo" width="150"/>
+```
+
+<img src="https://github.com/smarkwal/jarhc/blob/master/docs/jarhc-logo.png?raw=true" alt="JarHC Logo" width="150"/>
 
 ---
 
-## Links
+## Quote
+
+```markdown
+> This is a quote.
+```
+
+> This is a quote.
+
+Can also be used to create "alerts":
+
+```markdown
+> **Important**<br/>
+> This is a note.
+```
+
+> **Important**<br/>
+> This is a note.
+
+---
+
+## Link
 
 ```markdown
 [Google](https://www.google.com)
 ```
 
 [Google](https://www.google.com)
+
+### Link to Wiki page
+
+Important: It does not matter whether Wiki page is saved in a subdirectory.
+
+```markdown
+[Home Page](Home)
+```
+
+[Home Page](Home)<br/>
 
 ### Link to section in same page
 
@@ -25,33 +65,6 @@
 ```
 
 [Embedded images](#embedded-images)
-
-## Links to Wiki pages
-
-Important: It does not matter whether Wiki pages are saved in subfolders.
-
-### Short links
-
-```markdown
-[Home Page](Home)
-```
-
-[Home Page](Home)<br/>
-
-**Working in GitHub but not in IntelliJ:**
-
-```markdown
-[[Home]]
-[[Home Page|Home]]
-```
-
-### URL links
-
-```markdown
-[Home Page](https://github.com/smarkwal/jarhc/wiki/Home)
-```
-
-[Home Page](https://github.com/smarkwal/jarhc/wiki/Home)
 
 ---
 
@@ -72,34 +85,29 @@ Line 1<br/>
 Line 2
 ```
 
-Also works in lists:
-
-* Item 1\
-  Item 1, line 2
-* Item 2  
-  Item 2, line 2
-* Item 3<br/>
-  Item 3, line 2
+All three options also work in lists and quotes. `<br/>` also works in tables.
 
 ---
 
-## Tables
+## Table
 
 ```markdown
-| Left     | Center | Right |
-|:---------|:------:|------:|
-| `code`   | 230 KB |     1 |
-| **bold** |  12 B  |     2 |
+| Left                      |          Center           |                     Right |
+|:--------------------------|:-------------------------:|--------------------------:|
+| `code`                    | 230 KB                    | 1                         |
+| **bold**                  | 12 B                      | 2                         |
+| This is a vert long text. | This is a vert long text. | This is a vert long text. |
 ```
 
-| Left     | Center | Right |
-|:---------|:------:|------:|
-| `code`   | 230 KB |     1 |
-| **bold** |  12 B  |     2 |
+| Left                      |          Center           |                     Right |
+|:--------------------------|:-------------------------:|--------------------------:|
+| `code`                    |          230 KB           |                         1 |
+| **bold**                  |           12 B            |                         2 |
+| This is a vert long text. | This is a vert long text. | This is a vert long text. |
 
 ---
 
-## Collapsed sections
+## Collapsed section
 
 ```markdown
 <details>
@@ -117,22 +125,24 @@ Add any kind of content here.
 
 </details>
 
-### Diagrams
+### Diagram
 
 ````markdown
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+graph TD
+    A-->B
+    A-->C
+    B-->D
+    C-->D
 ```
 ````
 
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+graph TD
+    A --> B
+    A --> C
+    B --> D
+    C --> D
 ```
+
+[Mermaid Diagram Syntax](https://mermaid.js.org/intro/syntax-reference.html)
