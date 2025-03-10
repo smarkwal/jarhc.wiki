@@ -4,7 +4,7 @@ JarHC is available as a Gradle plugin. It can be used to analyze the dependencie
 
 ```kotlin
 plugins {
-    id("org.jarhc") version "1.1.1"
+    id("org.jarhc") version "1.2.0"
 }
 ```
 
