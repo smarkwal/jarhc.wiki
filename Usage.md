@@ -160,6 +160,16 @@ Default: "ParentLast"
 
 Example: `--strategy ParentFirst`
 
+#### Isolated scan
+
+```
+--isolated-scan
+```
+
+Scan all artifacts on the classpath in isolation. Artifacts cannot "see" each other.
+This mode is useful when JAR files are self-contained and do not depend on each other, for example when scanning a set of plugins of a framework.
+The framework artifacts are usually specified as "provided".
+
 #### Custom Maven repository
 
 ```
