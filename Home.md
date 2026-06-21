@@ -42,7 +42,7 @@ And last but not least:
 
 * **You can use JarHC to analyze the binary compatibility between Hadoop 3.4.0 and SLF4J version 2.0.16.**
 
-While binary compatibility own does not guarantee functional compatibility, binary compatibility is usually a good indicator whether the libraries will work together as expected.
+While binary compatibility alone does not guarantee functional compatibility, binary compatibility is usually a good indicator whether the libraries will work together as expected.
 And if the JarHC finds binary incompatibilities, you can take a closer look at the affected classes and methods.
 
 **More information**

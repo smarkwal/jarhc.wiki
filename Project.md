@@ -1,9 +1,9 @@
 ## Requirements
 
 * JarHC requires at least Java 11.
-* JarHC has been tested with Java 11, Java 17, and Java 21.
+* JarHC has been tested with Java 11, Java 17, Java 21, and Java 25.
 
-Note: JarHC is able to analyze Java classes compiled for Java 1.0 to Java 21, independent of which Java version is used to run JarHC.
+Note: JarHC is able to analyze Java classes compiled for Java 1.0 to Java 25, independent of which Java version is used to run JarHC.
 
 ## License
 
