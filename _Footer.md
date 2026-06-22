@@ -1,1 +1,0 @@
-JarHC - JAR Health Check | [jarhc.org](http://jarhc.org)
