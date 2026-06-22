@@ -289,22 +289,19 @@ Every collection name will be replaced with the list of artifacts in that collec
 
 A set of low-level options can be set using Java System Properties.
 
-#### HTTP client for Maven Search API
+#### HTTP client for deps.dev API
 
-URL pattern with `%s` as placeholder for checksum:
+URL pattern with `%s` as placeholder for URL-encoded base64 checksum:
 
 ```properties
-jarhc.search.url=https://search.maven.org/solrsearch/select?q=1:%%22%s%%22&rows=20&wt=json
+jarhc.search.url=https://api.deps.dev/v3/query?hash.type=SHA1&hash.value=%s
 ```
 
 Timeout in seconds:
 
 ```properties
-jarhc.search.timeout=65
+jarhc.search.timeout=30
 ```
-
-Important: The Maven Search API often requires 15, 30, or even 45 seconds to respond.
-If the timeout is too short, JarHC may not find the artifact.
 
 HTTP request header "User-Agent":
 
